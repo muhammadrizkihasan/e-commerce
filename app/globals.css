@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-success: #144226;
+  --color-warning: #8E4E00;
+  --color-light-primary: #144226;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #2D5A3C;
+  --color-light-on-primary-container: #FFFFFF;
+  --color-light-secondary: #8E4E00;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFEEE2;
+  --color-light-on-secondary-container: #6C3A00;
+  --color-light-tertiary: #5C2B34;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #F9FAF5;
+  --color-light-on-background: #1A1C1A;
+  --color-light-surface: #F9FAF5;
+  --color-light-surface-dim: #D9DAD6;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F3F4EF;
+  --color-light-surface-container: #EDEEEA;
+  --color-light-surface-container-high: #E7E9E4;
+  --color-light-surface-container-highest: #E2E3DE;
+  --color-light-on-surface: #1A1C1A;
+  --color-light-surface-variant: #DDE5DB;
+  --color-light-on-surface-variant: #414942;
+  --color-light-outline: #717971;
+  --color-light-outline-variant: #C1C9BF;
+  --color-light-inverse-surface: #2E312E;
+  --color-light-inverse-on-surface: #F0F1EC;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-title: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+  --spacing-page-margin: 24px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F9FAF5;
+    color: #1A1C1A;
+  }
+
+  body {
+    background-color: #F9FAF5;
+    color: #1A1C1A;
+    font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  button:not(:disabled),
+  a[href],
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

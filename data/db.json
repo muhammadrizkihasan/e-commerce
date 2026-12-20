@@ -1,0 +1,1464 @@
+{
+  "categories": [
+    {
+      "id": "cat-ransel",
+      "name": "Ransel & Travel",
+      "slug": "ransel-travel",
+      "description": "Ransel harian, tote kanvas, dan duffel perjalanan akhir pekan tahan percikan air.",
+      "status": "Aktif",
+      "createdAt": "2026-10-01T08:00:00.000Z",
+      "updatedAt": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "id": "cat-selempang",
+      "name": "Tas Selempang",
+      "slug": "tas-selempang",
+      "description": "Tas selempang ringkas untuk komuter kota dan mobilitas cepat.",
+      "status": "Aktif",
+      "createdAt": "2026-10-02T08:00:00.000Z",
+      "updatedAt": "2026-12-15T10:00:00.000Z"
+    },
+    {
+      "id": "cat-pouch",
+      "name": "Pouch & Sleeve",
+      "slug": "pouch-sleeve",
+      "description": "Organizer modular kabel, perlengkapan harian, dan sleeve laptop kulit nabati.",
+      "status": "Aktif",
+      "createdAt": "2026-10-05T08:00:00.000Z",
+      "updatedAt": "2026-12-17T10:00:00.000Z"
+    },
+    {
+      "id": "cat-aksesori",
+      "name": "Aksesori",
+      "slug": "aksesori",
+      "description": "Dompet kartu kulit nabati, strap kamera anyaman, dan pelengkap harian.",
+      "status": "Aktif",
+      "createdAt": "2026-10-10T08:00:00.000Z",
+      "updatedAt": "2026-12-12T10:00:00.000Z"
+    },
+    {
+      "id": "cat-kolaborasi",
+      "name": "Edisi Kolaborasi 2025",
+      "slug": "edisi-kolaborasi-2025",
+      "description": "Koleksi terbatas tahun lalu yang telah selesai diproduksi.",
+      "status": "Diarsipkan",
+      "createdAt": "2025-06-01T08:00:00.000Z",
+      "updatedAt": "2026-01-10T10:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-rinjani",
+      "slug": "ransel-kanvas-rinjani-22l",
+      "sku": "LC-RNJ-22G",
+      "categoryId": "cat-ransel",
+      "categoryName": "Ransel & Travel",
+      "name": "Ransel Kanvas Rinjani 22L",
+      "description": "Ransel harian berkapasitas 22 liter yang dijahit dari kanvas katun berlapis lilin 14 oz tahan percikan hujan ringan. Dilengkapi tali pengikat kulit nabati asli, gesper kuningan padat, serta kompartemen laptop berlapis busa untuk perangkat hingga 15 inci.",
+      "highlights": [
+        "Dimensi: 44 × 30 × 16 cm (masuk kabin pesawat)",
+        "Dua saku samping untuk botol minum hingga 750 ml",
+        "Panel punggung berjahit ganda dengan sirkulasi udara"
+      ],
+      "specs": {
+        "material": "Kanvas Lilin 14 oz",
+        "capacity": "22 Liter",
+        "laptopFit": "Hingga 15 Inci",
+        "sku": "LC-RNJ-22G"
+      },
+      "price": 685000,
+      "stock": 14,
+      "imageUrl": "/images/prod_ransel_rinjani.jpg",
+      "isActive": true,
+      "isFeatured": true,
+      "isNew": false,
+      "soldCount": 48,
+      "createdAt": "2026-11-01T08:00:00.000Z",
+      "updatedAt": "2026-12-19T14:20:00.000Z"
+    },
+    {
+      "id": "prod-karsa",
+      "slug": "tas-selempang-karsa-6l",
+      "sku": "LC-KRS-06O",
+      "categoryId": "cat-selempang",
+      "categoryName": "Tas Selempang",
+      "name": "Tas Selempang Karsa 6L",
+      "description": "Tas selempang komuter berkapasitas 6 liter dengan akses cepat dari atas dan penutup klip magnetik berlapis kulit nabati. Cocok untuk kamera mirrorless, tablet 11 inci, buku catatan, dan perlengkapan kerja ringan.",
+      "highlights": [
+        "Tali selempang webbing katun tebal yang dapat disesuaikan",
+        "Saku rahasia beritsleting di panel belakang",
+        "Lapisan dalam ripstop anti air berwarna zaitun"
+      ],
+      "specs": {
+        "material": "Kanvas Lilin 12 oz",
+        "capacity": "6 Liter",
+        "laptopFit": "Tablet 11 Inci",
+        "sku": "LC-KRS-06O"
+      },
+      "price": 425000,
+      "stock": 8,
+      "imageUrl": "/images/prod_sling_karsa.jpg",
+      "isActive": true,
+      "isFeatured": true,
+      "isNew": false,
+      "soldCount": 32,
+      "createdAt": "2026-11-03T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:47:32.081Z"
+    },
+    {
+      "id": "prod-nusa",
+      "slug": "pouch-modular-nusa",
+      "sku": "LC-NSA-01C",
+      "categoryId": "cat-pouch",
+      "categoryName": "Pouch & Sleeve",
+      "name": "Pouch Modular Nusa",
+      "description": "Organizer modular ringkas berwarna cokelat oker untuk menyimpan pengisi daya, kabel, SSD eksternal, dan alat tulis. Menggunakan ritsleting kuningan antik YKK serta penarik kulit nabati jahit tangan.",
+      "highlights": [
+        "Empat sekat elastis internal untuk kabel & adaptor",
+        "Tali jinjing samping dari kulit nabati asli",
+        "Ukuran ringkas mudah masuk ke ransel maupun tote"
+      ],
+      "specs": {
+        "material": "Kanvas Lilin 12 oz",
+        "capacity": "1.8 Liter",
+        "laptopFit": "Aksesori & Kabel",
+        "sku": "LC-NSA-01C"
+      },
+      "price": 215000,
+      "stock": 1,
+      "imageUrl": "/images/prod_pouch_nusa.jpg",
+      "isActive": true,
+      "isFeatured": true,
+      "isNew": false,
+      "soldCount": 56,
+      "createdAt": "2026-11-05T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:41:15.648Z"
+    },
+    {
+      "id": "prod-batara",
+      "slug": "sleeve-kulit-batara-14",
+      "sku": "LC-BTR-14L",
+      "categoryId": "cat-pouch",
+      "categoryName": "Pouch & Sleeve",
+      "name": "Sleeve Kulit Batara 14\"",
+      "description": "Pelindung laptop ramping 14 inci yang memadukan kulit nabati samak nabati warna cognac dengan tutup kanvas lilin hijau tua dan kancing tekan kuningan padat.",
+      "highlights": [
+        "Lapisan dalam microfiber lembut anti gores",
+        "Konstruksi jahit tepi nilon lilin yang sangat awet",
+        "Presisi untuk MacBook Pro 14\" dan ultrabook setara"
+      ],
+      "specs": {
+        "material": "Kulit Nabati & Kanvas",
+        "capacity": "Slim Sleeve",
+        "laptopFit": "Hingga 14 Inci",
+        "sku": "LC-BTR-14L"
+      },
+      "price": 490000,
+      "stock": 0,
+      "imageUrl": "/images/prod_sleeve_batara.jpg",
+      "isActive": true,
+      "isFeatured": true,
+      "isNew": false,
+      "soldCount": 27,
+      "createdAt": "2026-11-08T08:00:00.000Z",
+      "updatedAt": "2026-12-17T16:40:00.000Z"
+    },
+    {
+      "id": "prod-selaras",
+      "slug": "tote-bag-kanvas-selaras",
+      "sku": "LC-SLR-16E",
+      "categoryId": "cat-ransel",
+      "categoryName": "Ransel & Travel",
+      "name": "Tote Bag Kanvas Selaras",
+      "description": "Tote bag kanvas berat berwarna ecru dengan pegangan webbing hijau hutan dan alas kulit nabati yang kokoh. Berdiri tegak bahkan saat belum terisi penuh.",
+      "highlights": [
+        "Alas kulit penuh melindungi isi dari permukaan basah",
+        "Gesper kuningan dan paku keling penguat titik beban",
+        "Muat laptop 15 inci, map A4, dan botol minum"
+      ],
+      "specs": {
+        "material": "Kanvas Katun 16 oz",
+        "capacity": "16 Liter",
+        "laptopFit": "Hingga 15 Inci",
+        "sku": "LC-SLR-16E"
+      },
+      "price": 310000,
+      "stock": 20,
+      "imageUrl": "/images/prod_tote_selaras.jpg",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 24,
+      "createdAt": "2026-12-10T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:45:02.652Z"
+    },
+    {
+      "id": "prod-merapi",
+      "slug": "duffel-perjalanan-merapi-38l",
+      "sku": "LC-MRP-38G",
+      "categoryId": "cat-ransel",
+      "categoryName": "Ransel & Travel",
+      "name": "Duffel Perjalanan Merapi 38L",
+      "description": "Tas duffel akhir pekan berkapasitas 38 liter yang cukup untuk perjalanan 3–4 hari. Dijahit dengan kanvas lilin 14 oz dan tali bahu kulit yang dapat dilepas pasang.",
+      "highlights": [
+        "Bukaan ritsleting lebar memudahkan penataan pakaian",
+        "Kantung sepatu terpisah di bagian samping",
+        "Ukuran sesuai standar kabin maskapai domestik"
+      ],
+      "specs": {
+        "material": "Kanvas Lilin 14 oz",
+        "capacity": "38 Liter",
+        "laptopFit": "Kompartemen 16\"",
+        "sku": "LC-MRP-38G"
+      },
+      "price": 890000,
+      "stock": 7,
+      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrAabBk8QweGbsc_6w1ewFvmaZ5RH7VORif8x7o4tGWfzRfPQ_DOxH3bSi82La07ioZpVRlA0WeTY94PFHWLMJtsanZzOp4xu5M2QZ2z_FXYTQMKZIF-IIb5sYO98hpE-o9PdU0cnWS6Jr4imTD4BVjRk70pdKXLsNhhqVZjJUlV_EH6Wax4oxfGzppLEX9pk4vOGy8ysV9FETa4rEN9muhMwi3Sntj_FfWOvAimhmHs_x1oyJY5TeGi2X3IEQ",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 18,
+      "createdAt": "2026-12-11T08:00:00.000Z",
+      "updatedAt": "2026-12-18T12:00:00.000Z"
+    },
+    {
+      "id": "prod-dompet",
+      "slug": "dompet-kartu-loka",
+      "sku": "LC-DMP-01Z",
+      "categoryId": "cat-aksesori",
+      "categoryName": "Aksesori",
+      "name": "Dompet Kartu Loka",
+      "description": "Dompet kartu tipis perpaduan kanvas zaitun dan kulit nabati samak nabati dengan hingga 6 slot kartu serta satu ruang uang lipat di bagian tengah.",
+      "highlights": [
+        "Profil super ramping nyaman di saku depan celana",
+        "Tepi kulit dipoles manual dengan beeswax",
+        "Semakin berkarakter dan patina seiring pemakaian"
+      ],
+      "specs": {
+        "material": "Kulit Nabati & Kanvas",
+        "capacity": "6 Kartu + Tunai",
+        "laptopFit": "Ukuran Saku",
+        "sku": "LC-DMP-01Z"
+      },
+      "price": 175000,
+      "stock": 18,
+      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrCjbHghn10lK44SEYkQgGImm4fqnL6XoIWTpJ-3RIVQI7ssT1gRNIS7SUKSDoxgDIp_FRFBUaawlQx5E-_FSvWIhZD3yxbTXcn21hweeSURaje-x1WLfwA1TLQ3GBpNikcHL46x44zQUwMb4-Y3CAwe6jivEeXs1D0qDzgsZVHOCNETxafC9bB3R6xrCnhPwd_t12rmsZkmjKd2rstCclcjoTFHZuN4dg1Ql7Pivwkyw-denlhHlGSYZA",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 39,
+      "createdAt": "2026-12-12T08:00:00.000Z",
+      "updatedAt": "2026-12-19T09:00:00.000Z"
+    },
+    {
+      "id": "prod-strap",
+      "slug": "strap-kamera-anyaman-sage",
+      "sku": "LC-STR-01S",
+      "categoryId": "cat-aksesori",
+      "categoryName": "Aksesori",
+      "name": "Strap Kamera Anyaman Sage",
+      "description": "Tali kamera anyaman katun warna sage yang lembut di leher dengan ujung pengikat kulit nabati dan ring baja tahan karat untuk kamera mirrorless maupun analog.",
+      "highlights": [
+        "Panjang nyaman 105 cm cocok dipakai menyilang atau di leher",
+        "Ujung kulit dilengkapi pelindung gores untuk bodi kamera",
+        "Kompatibel dengan sebagian besar kamera DSLR & mirrorless"
+      ],
+      "specs": {
+        "material": "Katun Anyam & Kulit",
+        "capacity": "Beban hingga 4 kg",
+        "laptopFit": "Universal Ring",
+        "sku": "LC-STR-01S"
+      },
+      "price": 245000,
+      "stock": 11,
+      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrBNQJBzRy-jBOYXSnA8Mgfpg-DrhQEGKKPvZd9KKoVaEE3RWDq4YlZwTq0aAOHtrWH5OknyhLO2gMrwbYOCOQUp16ixkNq2dFVpM4QLFDiWzZ3dkKJTJwn_Y-M-zZaIhjAouuZNMEzKPkRgJACpy5NaIJmMOG3c3OMQK8PhALIdJwCgUqbe9Y1xIS9BrkPAOMwLuZBqoM_Wk8Drpcl5rxEK4SWUCbUTaGxA-uB7AnB-6BmZX1odQl2Q0WI",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 16,
+      "createdAt": "2026-12-13T08:00:00.000Z",
+      "updatedAt": "2026-12-19T08:30:00.000Z"
+    },
+    {
+      "id": "prod-dompet-v1",
+      "slug": "dompet-kartu-loka-v1",
+      "sku": "LC-DMP-00V",
+      "categoryId": "cat-aksesori",
+      "categoryName": "Aksesori",
+      "name": "Dompet Kartu Loka Edisi Lama",
+      "description": "Versi terdahulu dompet kartu Loka yang telah digantikan oleh seri terbaru.",
+      "highlights": [
+        "Diarsipkan dari katalog aktif toko"
+      ],
+      "specs": {
+        "material": "Kanvas & Kulit",
+        "capacity": "4 Kartu",
+        "laptopFit": "Ukuran Saku",
+        "sku": "LC-DMP-00V"
+      },
+      "price": 150000,
+      "stock": 0,
+      "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrCjbHghn10lK44SEYkQgGImm4fqnL6XoIWTpJ-3RIVQI7ssT1gRNIS7SUKSDoxgDIp_FRFBUaawlQx5E-_FSvWIhZD3yxbTXcn21hweeSURaje-x1WLfwA1TLQ3GBpNikcHL46x44zQUwMb4-Y3CAwe6jivEeXs1D0qDzgsZVHOCNETxafC9bB3R6xrCnhPwd_t12rmsZkmjKd2rstCclcjoTFHZuN4dg1Ql7Pivwkyw-denlhHlGSYZA",
+      "isActive": false,
+      "isFeatured": false,
+      "isNew": false,
+      "soldCount": 62,
+      "createdAt": "2025-11-01T08:00:00.000Z",
+      "updatedAt": "2026-12-02T09:00:00.000Z"
+    },
+    {
+      "id": "prod-duffel-kalimantan",
+      "slug": "duffel-travel-kalimantan-35l",
+      "sku": "LC-DFL-35K",
+      "categoryId": "cat-ransel",
+      "categoryName": "Ransel & Travel",
+      "name": "Duffel Travel Kalimantan 35L",
+      "description": "Tas duffel perjalanan akhir pekan berkapasitas 35 liter dari kanvas lilin 16 oz dengan pegangan kulit nabati dan tali bahu lepas-pasang.",
+      "highlights": [
+        "Kapasitas kabin pesawat 35 liter",
+        "Resleting kuningan YKK dua arah yang kokoh",
+        "Kompartemen sepatu terpisah di bagian samping"
+      ],
+      "specs": {
+        "material": "Kanvas Lilin 16 oz",
+        "capacity": "35 Liter",
+        "laptopFit": "Hingga 16 Inci",
+        "sku": "LC-DFL-35K"
+      },
+      "price": 895000,
+      "stock": 11,
+      "imageUrl": "/images/prod_duffel_kalimantan.jpg",
+      "isActive": true,
+      "isFeatured": true,
+      "isNew": true,
+      "soldCount": 19,
+      "createdAt": "2026-12-10T08:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "prod-ransel-bromo",
+      "slug": "ransel-harian-bromo-18l",
+      "sku": "LC-BRM-18H",
+      "categoryId": "cat-ransel",
+      "categoryName": "Ransel & Travel",
+      "name": "Ransel Harian Bromo 18L",
+      "description": "Ransel ringkas 18 liter untuk aktivitas harian dan kuliah, dilengkapi tali kulit nabati serta saku depan beritsleting.",
+      "highlights": [
+        "Bobot ringan hanya 780 gram",
+        "Slot laptop berlapis busa 14 inci",
+        "Tahan percikan air hujan ringan"
+      ],
+      "specs": {
+        "material": "Kanvas Lilin 12 oz",
+        "capacity": "18 Liter",
+        "laptopFit": "Hingga 14 Inci",
+        "sku": "LC-BRM-18H"
+      },
+      "price": 590000,
+      "stock": 16,
+      "imageUrl": "/images/prod_ransel_rinjani.jpg",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 24,
+      "createdAt": "2026-12-11T08:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "prod-messenger-jakarta",
+      "slug": "tas-messenger-jakarta-14l",
+      "sku": "LC-MSG-14J",
+      "categoryId": "cat-selempang",
+      "categoryName": "Tas Selempang",
+      "name": "Tas Messenger Jakarta 14L",
+      "description": "Tas messenger kerja berkapasitas 14 liter dengan penutup flap kulit nabati dan organizer dokumen rapi.",
+      "highlights": [
+        "Muat laptop 15 inci dan dokumen A4",
+        "Bantalan bahu kulit yang nyaman",
+        "Saku akses cepat di balik flap depan"
+      ],
+      "specs": {
+        "material": "Kanvas Charcoal 14 oz",
+        "capacity": "14 Liter",
+        "laptopFit": "Hingga 15 Inci",
+        "sku": "LC-MSG-14J"
+      },
+      "price": 640000,
+      "stock": 8,
+      "imageUrl": "/images/prod_sling_karsa.jpg",
+      "isActive": true,
+      "isFeatured": true,
+      "isNew": true,
+      "soldCount": 15,
+      "createdAt": "2026-12-12T08:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "prod-waistbag-bali",
+      "slug": "waistbag-komuter-bali-3l",
+      "sku": "LC-WST-03B",
+      "categoryId": "cat-selempang",
+      "categoryName": "Tas Selempang",
+      "name": "Waistbag Komuter Bali 3L",
+      "description": "Tas pinggang sekaligus sling bag 3 liter berwarna sandstone untuk membawa ponsel, dompet, dan kunci dengan praktis.",
+      "highlights": [
+        "Tali webbing katun dengan gesper pelepas cepat",
+        "Sekat jala internal untuk barang kecil",
+        "Lapisan dalam anti air"
+      ],
+      "specs": {
+        "material": "Kanvas Katun 12 oz",
+        "capacity": "3 Liter",
+        "laptopFit": "Non-Laptop",
+        "sku": "LC-WST-03B"
+      },
+      "price": 315000,
+      "stock": 22,
+      "imageUrl": "/images/prod_waistbag_bali.jpg",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 37,
+      "createdAt": "2026-12-12T09:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "prod-pouch-kamera",
+      "slug": "pouch-kamera-flores",
+      "sku": "LC-PCH-04F",
+      "categoryId": "cat-pouch",
+      "categoryName": "Pouch & Sleeve",
+      "name": "Pouch Kamera Flores",
+      "description": "Pouch kamera berbantalan busa tebal yang dapat digunakan mandiri atau dimasukkan ke dalam ransel Rinjani 22L.",
+      "highlights": [
+        "2 sekat velcro yang dapat diatur ulang",
+        "Muat 1 bodi mirrorless dan 2 lensa",
+        "Lapisan beludru lembut anti gores"
+      ],
+      "specs": {
+        "material": "Kanvas Lilin & Busa EVA",
+        "capacity": "4 Liter",
+        "laptopFit": "Non-Laptop",
+        "sku": "LC-PCH-04F"
+      },
+      "price": 275000,
+      "stock": 13,
+      "imageUrl": "/images/prod_pouch_kamera.jpg",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 12,
+      "createdAt": "2026-12-13T08:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "prod-sleeve-ipad",
+      "slug": "sleeve-tablet-11-inci-cendana",
+      "sku": "LC-SLV-11C",
+      "categoryId": "cat-pouch",
+      "categoryName": "Pouch & Sleeve",
+      "name": "Sleeve Tablet 11 Inci Cendana",
+      "description": "Pelindung tablet 11 inci dari kulit sapi samak nabati berwarna terakota dengan jahitan tangan yang presisi.",
+      "highlights": [
+        "Kulit nabati asli yang membentuk patina alami",
+        "Lapisan dalam microfiber lembut",
+        "Slot khusus stylus di bagian samping"
+      ],
+      "specs": {
+        "material": "Kulit Nabati Full-Grain",
+        "capacity": "Tablet 11 Inci",
+        "laptopFit": "Tablet 11 Inci",
+        "sku": "LC-SLV-11C"
+      },
+      "price": 345000,
+      "stock": 10,
+      "imageUrl": "/images/prod_sleeve_ipad.jpg",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 18,
+      "createdAt": "2026-12-14T08:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "prod-tote-pasar",
+      "slug": "tote-lipat-kanvas-semeru",
+      "sku": "LC-TOT-16S",
+      "categoryId": "cat-ransel",
+      "categoryName": "Ransel & Travel",
+      "name": "Tote Lipat Kanvas Semeru",
+      "description": "Tote bag serbaguna dari kanvas katun tebal berwarna krem alami dengan tali pegangan webbing zaitun yang kuat.",
+      "highlights": [
+        "Daya tahan beban hingga 15 kg",
+        "Dapat dilipat ringkas saat tidak dipakai",
+        "Saku dalam untuk dompet dan kunci"
+      ],
+      "specs": {
+        "material": "Kanvas Katun 14 oz",
+        "capacity": "16 Liter",
+        "laptopFit": "Hingga 14 Inci",
+        "sku": "LC-TOT-16S"
+      },
+      "price": 225000,
+      "stock": 28,
+      "imageUrl": "/images/prod_tote_pasar.jpg",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 41,
+      "createdAt": "2026-12-15T08:00:00.000Z",
+      "updatedAt": "2026-12-19T10:00:00.000Z"
+    },
+    {
+      "id": "prod-gantungan-kunci",
+      "slug": "gantungan-kunci-kulit-kuningan",
+      "sku": "LC-KEY-01B",
+      "categoryId": "cat-aksesori",
+      "categoryName": "Aksesori",
+      "name": "Gantungan Kunci Kulit & Kuningan",
+      "description": "Gantungan kunci harian dari kulit nabati tebal dengan karabiner kuningan padat yang dapat dikaitkan ke sabuk atau tas.",
+      "highlights": [
+        "Karabiner kuningan padat anti karat",
+        "Kulit nabati 3,5 mm jahit tangan",
+        "Ring kunci baja tahan lama"
+      ],
+      "specs": {
+        "material": "Kulit Nabati & Kuningan",
+        "capacity": "Hingga 6 Kunci",
+        "laptopFit": "Ukuran Saku",
+        "sku": "LC-KEY-01B"
+      },
+      "price": 115000,
+      "stock": 34,
+      "imageUrl": "/images/prod_gantungan_kunci.jpg",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 55,
+      "createdAt": "2026-12-16T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:41:15.648Z"
+    },
+    {
+      "id": "prod-tempat-botol",
+      "slug": "holder-botol-minum-kanvas",
+      "sku": "LC-BTL-01K",
+      "categoryId": "cat-aksesori",
+      "categoryName": "Aksesori",
+      "name": "Holder Botol Minum Kanvas",
+      "description": "Tas selempang khusus botol minum berbahan kanvas lilin dengan tali bahu katun yang dapat disesuaikan.",
+      "highlights": [
+        "Muat tumbler hingga kapasitas 1 liter",
+        "Tali serut di bagian atas agar botol aman",
+        "Saku kecil di depan untuk kartu akses"
+      ],
+      "specs": {
+        "material": "Kanvas Lilin 12 oz",
+        "capacity": "1 Liter",
+        "laptopFit": "Non-Laptop",
+        "sku": "LC-BTL-01K"
+      },
+      "price": 165000,
+      "stock": 17,
+      "imageUrl": "/images/prod_tempat_botol.jpg",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 29,
+      "createdAt": "2026-12-17T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:45:10.273Z"
+    },
+    {
+      "id": "prod-organizer-paspor",
+      "slug": "organizer-paspor-tiket-kulit",
+      "sku": "LC-PSP-01T",
+      "categoryId": "cat-aksesori",
+      "categoryName": "Aksesori",
+      "name": "Organizer Paspor & Tiket Kulit",
+      "description": "Dompet perjalanan dari kulit nabati untuk menyimpan paspor, boarding pass, kartu SIM, dan pena kecil dalam satu tempat.",
+      "highlights": [
+        "2 slot paspor dan 4 slot kartu",
+        "Saku panjang untuk boarding pass",
+        "Loop kulit untuk pena ukuran saku"
+      ],
+      "specs": {
+        "material": "Kulit Nabati Full-Grain",
+        "capacity": "2 Paspor + 4 Kartu",
+        "laptopFit": "Ukuran Saku Jaket",
+        "sku": "LC-PSP-01T"
+      },
+      "price": 295000,
+      "stock": 13,
+      "imageUrl": "/images/prod_sleeve_batara.jpg",
+      "isActive": true,
+      "isFeatured": false,
+      "isNew": true,
+      "soldCount": 23,
+      "createdAt": "2026-12-18T08:00:00.000Z",
+      "updatedAt": "2026-12-20T08:44:44.817Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-e305d9b0",
+      "orderNumber": "LC-2026-2250",
+      "ownerId": "user-87928d28",
+      "customerName": "Nadia Kusuma",
+      "customerEmail": "nadia.kusuma@email.id",
+      "customerPhone": "0812-3456-7890",
+      "shippingAddress": "Jl. Dago Pakar Barat No. 14",
+      "province": "Jawa Barat",
+      "city": "Bandung",
+      "district": "Cimenyan",
+      "postalCode": "40198",
+      "orderNote": "Tolong bungkus kertas kraft rapi.",
+      "items": [
+        {
+          "productId": "prod-karsa",
+          "productSlug": "tas-selempang-karsa-6l",
+          "productName": "Tas Selempang Karsa 6L",
+          "productPrice": 425000,
+          "quantity": 1,
+          "subtotal": 425000,
+          "imageUrl": "/images/prod_sling_karsa.jpg"
+        }
+      ],
+      "subtotal": 425000,
+      "shippingCost": 25000,
+      "discountAmount": 0,
+      "totalAmount": 450000,
+      "paymentStatus": "PENDING",
+      "orderStatus": "PENDING_PAYMENT",
+      "paymentMethod": "QRIS",
+      "midtransTransactionId": "MT-LC-2026-2250",
+      "snapToken": "71094476-9a6a-418d-8c64-26a1f2432b1a",
+      "statusHistory": [
+        {
+          "id": "evt-a3551f",
+          "status": "PENDING_PAYMENT",
+          "changedBy": "System",
+          "note": "Pesanan dibuat, menunggu pembayaran.",
+          "createdAt": "2026-12-20T08:47:32.081Z"
+        }
+      ],
+      "createdAt": "2026-12-20T08:47:32.081Z",
+      "updatedAt": "2026-12-20T08:47:32.081Z"
+    },
+    {
+      "id": "ord-6479a1a5",
+      "orderNumber": "LC-2026-2497",
+      "ownerId": "user-87928d28",
+      "customerName": "Nadia Kusuma",
+      "customerEmail": "nadia.kusuma@email.id",
+      "customerPhone": "0812-3456-7890",
+      "shippingAddress": "Jl. Dago Pakar Barat No. 14",
+      "province": "Jawa Barat",
+      "city": "Bandung",
+      "district": "Cimenyan",
+      "postalCode": "40198",
+      "orderNote": "Tolong bungkus kertas kraft rapi.",
+      "items": [
+        {
+          "productId": "prod-tempat-botol",
+          "productSlug": "holder-botol-minum-kanvas",
+          "productName": "Holder Botol Minum Kanvas",
+          "productPrice": 165000,
+          "quantity": 1,
+          "subtotal": 165000,
+          "imageUrl": "/images/prod_tempat_botol.jpg"
+        }
+      ],
+      "subtotal": 165000,
+      "shippingCost": 25000,
+      "discountAmount": 0,
+      "totalAmount": 190000,
+      "paymentStatus": "PENDING",
+      "orderStatus": "PENDING_PAYMENT",
+      "paymentMethod": "QRIS",
+      "midtransTransactionId": "MT-LC-2026-2497",
+      "snapToken": "125f2108-3233-4ad5-9f50-cbceb70fca1d",
+      "statusHistory": [
+        {
+          "id": "evt-0ce749",
+          "status": "PENDING_PAYMENT",
+          "changedBy": "System",
+          "note": "Pesanan dibuat, menunggu pembayaran.",
+          "createdAt": "2026-12-20T08:45:10.273Z"
+        }
+      ],
+      "createdAt": "2026-12-20T08:45:10.273Z",
+      "updatedAt": "2026-12-20T08:45:10.273Z"
+    },
+    {
+      "id": "ord-b0161957",
+      "orderNumber": "LC-2026-3729",
+      "ownerId": "user-87928d28",
+      "customerName": "Nadia Kusuma",
+      "customerEmail": "nadia.kusuma@email.id",
+      "customerPhone": "0812-3456-7890",
+      "shippingAddress": "Jl. Dago Pakar Barat No. 14",
+      "province": "Jawa Barat",
+      "city": "Bandung",
+      "district": "Cimenyan",
+      "postalCode": "40198",
+      "orderNote": "Tolong bungkus kertas kraft rapi.",
+      "items": [
+        {
+          "productId": "prod-selaras",
+          "productSlug": "tote-bag-kanvas-selaras",
+          "productName": "Tote Bag Kanvas Selaras",
+          "productPrice": 310000,
+          "quantity": 1,
+          "subtotal": 310000,
+          "imageUrl": "/images/prod_tote_selaras.jpg"
+        }
+      ],
+      "subtotal": 310000,
+      "shippingCost": 25000,
+      "discountAmount": 0,
+      "totalAmount": 335000,
+      "paymentStatus": "PENDING",
+      "orderStatus": "PENDING_PAYMENT",
+      "paymentMethod": "QRIS",
+      "midtransTransactionId": "MT-LC-2026-3729",
+      "snapToken": "2ad11f66-b9f9-4010-be51-6a52333935bf",
+      "statusHistory": [
+        {
+          "id": "evt-cd7c8a",
+          "status": "PENDING_PAYMENT",
+          "changedBy": "System",
+          "note": "Pesanan dibuat, menunggu pembayaran.",
+          "createdAt": "2026-12-20T08:45:02.652Z"
+        }
+      ],
+      "createdAt": "2026-12-20T08:45:02.652Z",
+      "updatedAt": "2026-12-20T08:45:02.652Z"
+    },
+    {
+      "id": "ord-8f27db37",
+      "orderNumber": "LC-2026-8358",
+      "ownerId": "user-87928d28",
+      "customerName": "Nadia Kusuma",
+      "customerEmail": "nadia.kusuma@email.id",
+      "customerPhone": "0812-3456-7890",
+      "shippingAddress": "Jl. Dago Pakar Barat No. 14",
+      "province": "Jawa Barat",
+      "city": "Bandung",
+      "district": "Cimenyan",
+      "postalCode": "40198",
+      "orderNote": "Tolong bungkus kertas kraft rapi.",
+      "items": [
+        {
+          "productId": "prod-organizer-paspor",
+          "productSlug": "organizer-paspor-tiket-kulit",
+          "productName": "Organizer Paspor & Tiket Kulit",
+          "productPrice": 295000,
+          "quantity": 1,
+          "subtotal": 295000,
+          "imageUrl": "/images/prod_sleeve_batara.jpg"
+        }
+      ],
+      "subtotal": 295000,
+      "shippingCost": 25000,
+      "discountAmount": 0,
+      "totalAmount": 320000,
+      "paymentStatus": "PENDING",
+      "orderStatus": "PENDING_PAYMENT",
+      "paymentMethod": "QRIS",
+      "midtransTransactionId": "MT-LC-2026-8358",
+      "snapToken": "f718add8-ab0b-4652-a47b-61069f6d1f57",
+      "statusHistory": [
+        {
+          "id": "evt-32cd08",
+          "status": "PENDING_PAYMENT",
+          "changedBy": "System",
+          "note": "Pesanan dibuat, menunggu pembayaran.",
+          "createdAt": "2026-12-20T08:44:44.817Z"
+        }
+      ],
+      "createdAt": "2026-12-20T08:44:44.817Z",
+      "updatedAt": "2026-12-20T08:44:44.817Z"
+    },
+    {
+      "id": "ord-af30c67f",
+      "orderNumber": "LC-2026-3719",
+      "ownerId": "user-87928d28",
+      "customerName": "Nadia Kusuma",
+      "customerEmail": "nadia.kusuma@email.id",
+      "customerPhone": "0812-3456-7890",
+      "shippingAddress": "Jl. Dago Pakar Barat No. 14",
+      "province": "Jawa Barat",
+      "city": "Bandung",
+      "district": "Cimenyan",
+      "postalCode": "40198",
+      "orderNote": "Tolong bungkus kertas kraft rapi.",
+      "items": [
+        {
+          "productId": "prod-organizer-paspor",
+          "productSlug": "organizer-paspor-tiket-kulit",
+          "productName": "Organizer Paspor & Tiket Kulit",
+          "productPrice": 295000,
+          "quantity": 1,
+          "subtotal": 295000,
+          "imageUrl": "/images/prod_sleeve_batara.jpg"
+        },
+        {
+          "productId": "prod-tempat-botol",
+          "productSlug": "holder-botol-minum-kanvas",
+          "productName": "Holder Botol Minum Kanvas",
+          "productPrice": 165000,
+          "quantity": 1,
+          "subtotal": 165000,
+          "imageUrl": "/images/prod_tempat_botol.jpg"
+        },
+        {
+          "productId": "prod-gantungan-kunci",
+          "productSlug": "gantungan-kunci-kulit-kuningan",
+          "productName": "Gantungan Kunci Kulit & Kuningan",
+          "productPrice": 115000,
+          "quantity": 1,
+          "subtotal": 115000,
+          "imageUrl": "/images/prod_gantungan_kunci.jpg"
+        },
+        {
+          "productId": "prod-nusa",
+          "productSlug": "pouch-modular-nusa",
+          "productName": "Pouch Modular Nusa",
+          "productPrice": 215000,
+          "quantity": 2,
+          "subtotal": 430000,
+          "imageUrl": "/images/prod_pouch_nusa.jpg"
+        }
+      ],
+      "subtotal": 1005000,
+      "shippingCost": 25000,
+      "discountAmount": 0,
+      "totalAmount": 1030000,
+      "paymentStatus": "PAID",
+      "orderStatus": "PROCESSING",
+      "paymentMethod": "QRIS",
+      "midtransTransactionId": "MT-LC-2026-3719",
+      "snapToken": "SNAP-9CC8DC4C-CD8",
+      "statusHistory": [
+        {
+          "id": "evt-9b5c2f",
+          "status": "PENDING_PAYMENT",
+          "changedBy": "System",
+          "note": "Pesanan dibuat, menunggu pembayaran.",
+          "createdAt": "2026-12-20T08:41:15.648Z"
+        }
+      ],
+      "createdAt": "2026-12-20T08:41:15.648Z",
+      "updatedAt": "2026-12-20T08:41:23.083Z"
+    },
+    {
+      "id": "ord-048",
+      "orderNumber": "LC-20261220-048",
+      "customerName": "Raka Pratama",
+      "customerEmail": "raka.pratama@email.id",
+      "customerPhone": "+62 812-8899-1122",
+      "shippingAddress": "Jl. Kemang Timur No. 48, Bangka",
+      "province": "DKI Jakarta",
+      "city": "Jakarta Selatan",
+      "district": "Mampang Prapatan",
+      "postalCode": "12730",
+      "orderNote": "Titip di pos satpam jika rumah kosong.",
+      "items": [
+        {
+          "productId": "prod-rinjani",
+          "productSlug": "ransel-kanvas-rinjani-22l",
+          "productName": "Ransel Kanvas Rinjani 22L",
+          "productPrice": 685000,
+          "quantity": 1,
+          "subtotal": 685000,
+          "imageUrl": "/images/prod_ransel_rinjani.jpg"
+        },
+        {
+          "productId": "prod-karsa",
+          "productSlug": "tas-selempang-karsa-6l",
+          "productName": "Tas Selempang Karsa 6L",
+          "productPrice": 425000,
+          "quantity": 1,
+          "subtotal": 425000,
+          "imageUrl": "/images/prod_sling_karsa.jpg"
+        },
+        {
+          "productId": "prod-nusa",
+          "productSlug": "pouch-modular-nusa",
+          "productName": "Pouch Modular Nusa",
+          "productPrice": 215000,
+          "quantity": 2,
+          "subtotal": 430000,
+          "imageUrl": "/images/prod_pouch_nusa.jpg"
+        }
+      ],
+      "subtotal": 1540000,
+      "shippingCost": 25000,
+      "discountAmount": 25000,
+      "totalAmount": 1540000,
+      "paymentStatus": "PAID",
+      "orderStatus": "PROCESSING",
+      "paymentMethod": "QRIS",
+      "midtransTransactionId": "mid-trx-9948102",
+      "snapToken": "snap-sbx-raka048qris9948102",
+      "statusHistory": [
+        {
+          "id": "ev-1",
+          "status": "PROCESSING",
+          "changedBy": "Admin · Nadia K.",
+          "note": "Pesanan masuk proses pengemasan gudang Bandung.",
+          "createdAt": "2026-12-20T09:45:00.000Z"
+        },
+        {
+          "id": "ev-2",
+          "status": "PAID (Webhook)",
+          "changedBy": "Midtrans Webhook",
+          "note": "Settlement via QRIS terverifikasi SHA-512.",
+          "createdAt": "2026-12-20T09:43:00.000Z"
+        },
+        {
+          "id": "ev-3",
+          "status": "PENDING_PAYMENT",
+          "changedBy": "Sistem",
+          "note": "Pesanan dibuat oleh pelanggan.",
+          "createdAt": "2026-12-20T09:42:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-20T09:42:00.000Z",
+      "updatedAt": "2026-12-20T09:45:00.000Z"
+    },
+    {
+      "id": "ord-047",
+      "orderNumber": "LC-20261220-047",
+      "customerName": "Sinta Maharani",
+      "customerEmail": "sinta.maharani@mail.id",
+      "customerPhone": "+62 813-2201-7788",
+      "shippingAddress": "Jl. Dipatiukur No. 19",
+      "province": "Jawa Barat",
+      "city": "Bandung",
+      "district": "Coblong",
+      "postalCode": "40132",
+      "items": [
+        {
+          "productId": "prod-karsa",
+          "productSlug": "tas-selempang-karsa-6l",
+          "productName": "Tas Selempang Karsa 6L",
+          "productPrice": 425000,
+          "quantity": 1,
+          "subtotal": 425000,
+          "imageUrl": "/images/prod_sling_karsa.jpg"
+        }
+      ],
+      "subtotal": 425000,
+      "shippingCost": 25000,
+      "discountAmount": 0,
+      "totalAmount": 450000,
+      "paymentStatus": "PENDING",
+      "orderStatus": "PENDING_PAYMENT",
+      "paymentMethod": "BCA Virtual Account",
+      "midtransTransactionId": "mid-trx-9948088",
+      "snapToken": "snap-sbx-sinta047bcava9948088",
+      "statusHistory": [
+        {
+          "id": "ev-4",
+          "status": "PENDING_PAYMENT",
+          "changedBy": "Sistem",
+          "note": "Menunggu transfer BCA Virtual Account 8077 0812 3400 8890.",
+          "createdAt": "2026-12-20T08:15:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-20T08:15:00.000Z",
+      "updatedAt": "2026-12-20T08:15:00.000Z"
+    },
+    {
+      "id": "ord-046",
+      "orderNumber": "LC-20261219-046",
+      "customerName": "Dimas Wijaya",
+      "customerEmail": "dimas.wijaya@mail.id",
+      "customerPhone": "+62 811-7640-3321",
+      "shippingAddress": "Jl. Dharmahusada No. 112",
+      "province": "Jawa Timur",
+      "city": "Surabaya",
+      "district": "Gubeng",
+      "postalCode": "60286",
+      "items": [
+        {
+          "productId": "prod-merapi",
+          "productSlug": "duffel-perjalanan-merapi-38l",
+          "productName": "Duffel Perjalanan Merapi 38L",
+          "productPrice": 890000,
+          "quantity": 1,
+          "subtotal": 890000,
+          "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrAabBk8QweGbsc_6w1ewFvmaZ5RH7VORif8x7o4tGWfzRfPQ_DOxH3bSi82La07ioZpVRlA0WeTY94PFHWLMJtsanZzOp4xu5M2QZ2z_FXYTQMKZIF-IIb5sYO98hpE-o9PdU0cnWS6Jr4imTD4BVjRk70pdKXLsNhhqVZjJUlV_EH6Wax4oxfGzppLEX9pk4vOGy8ysV9FETa4rEN9muhMwi3Sntj_FfWOvAimhmHs_x1oyJY5TeGi2X3IEQ"
+        }
+      ],
+      "subtotal": 890000,
+      "shippingCost": 25000,
+      "discountAmount": 25000,
+      "totalAmount": 890000,
+      "paymentStatus": "PAID",
+      "orderStatus": "READY_TO_SHIP",
+      "paymentMethod": "GoPay",
+      "midtransTransactionId": "mid-trx-9947910",
+      "snapToken": "snap-sbx-dimas046gopay9947910",
+      "statusHistory": [
+        {
+          "id": "ev-5",
+          "status": "READY_TO_SHIP",
+          "changedBy": "Admin · Nadia K.",
+          "note": "Paket telah diberi resi dan siap dijemput kurir.",
+          "createdAt": "2026-12-19T18:10:00.000Z"
+        },
+        {
+          "id": "ev-6",
+          "status": "PAID (Webhook)",
+          "changedBy": "Midtrans Webhook",
+          "note": "Settlement via GoPay terverifikasi.",
+          "createdAt": "2026-12-19T17:32:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-19T17:30:00.000Z",
+      "updatedAt": "2026-12-19T18:10:00.000Z"
+    },
+    {
+      "id": "ord-045",
+      "orderNumber": "LC-20261219-045",
+      "customerName": "Aulia Putri",
+      "customerEmail": "aulia.putri@mail.id",
+      "customerPhone": "+62 856-9120-3411",
+      "shippingAddress": "Jl. Kaliurang KM 5.5 No. 14",
+      "province": "DI Yogyakarta",
+      "city": "Sleman",
+      "district": "Depok",
+      "postalCode": "55281",
+      "items": [
+        {
+          "productId": "prod-selaras",
+          "productSlug": "tote-bag-kanvas-selaras",
+          "productName": "Tote Bag Kanvas Selaras",
+          "productPrice": 310000,
+          "quantity": 1,
+          "subtotal": 310000,
+          "imageUrl": "/images/prod_tote_selaras.jpg"
+        }
+      ],
+      "subtotal": 310000,
+      "shippingCost": 25000,
+      "discountAmount": 25000,
+      "totalAmount": 310000,
+      "paymentStatus": "EXPIRED",
+      "orderStatus": "CANCELED",
+      "paymentMethod": "Mandiri Bill",
+      "midtransTransactionId": "mid-trx-9947855",
+      "snapToken": "snap-sbx-aulia045mnd9947855",
+      "statusHistory": [
+        {
+          "id": "ev-7",
+          "status": "CANCELED",
+          "changedBy": "Midtrans Webhook",
+          "note": "Batas waktu pembayaran berakhir (expire).",
+          "createdAt": "2026-12-19T12:00:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-18T12:00:00.000Z",
+      "updatedAt": "2026-12-19T12:00:00.000Z"
+    },
+    {
+      "id": "ord-044",
+      "orderNumber": "LC-20261219-044",
+      "customerName": "Bagus Santoso",
+      "customerEmail": "bagus.santoso@mail.id",
+      "customerPhone": "+62 817-4410-9910",
+      "shippingAddress": "Jl. Pemuda No. 80",
+      "province": "Jawa Tengah",
+      "city": "Semarang",
+      "district": "Semarang Tengah",
+      "postalCode": "50132",
+      "items": [
+        {
+          "productId": "prod-dompet",
+          "productSlug": "dompet-kartu-loka",
+          "productName": "Dompet Kartu Loka",
+          "productPrice": 175000,
+          "quantity": 2,
+          "subtotal": 350000,
+          "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrCjbHghn10lK44SEYkQgGImm4fqnL6XoIWTpJ-3RIVQI7ssT1gRNIS7SUKSDoxgDIp_FRFBUaawlQx5E-_FSvWIhZD3yxbTXcn21hweeSURaje-x1WLfwA1TLQ3GBpNikcHL46x44zQUwMb4-Y3CAwe6jivEeXs1D0qDzgsZVHOCNETxafC9bB3R6xrCnhPwd_t12rmsZkmjKd2rstCclcjoTFHZuN4dg1Ql7Pivwkyw-denlhHlGSYZA"
+        },
+        {
+          "productId": "prod-strap",
+          "productSlug": "strap-kamera-anyaman-sage",
+          "productName": "Strap Kamera Anyaman Sage",
+          "productPrice": 245000,
+          "quantity": 1,
+          "subtotal": 245000,
+          "imageUrl": "https://lh3.googleusercontent.com/aida/ALJJyrBNQJBzRy-jBOYXSnA8Mgfpg-DrhQEGKKPvZd9KKoVaEE3RWDq4YlZwTq0aAOHtrWH5OknyhLO2gMrwbYOCOQUp16ixkNq2dFVpM4QLFDiWzZ3dkKJTJwn_Y-M-zZaIhjAouuZNMEzKPkRgJACpy5NaIJmMOG3c3OMQK8PhALIdJwCgUqbe9Y1xIS9BrkPAOMwLuZBqoM_Wk8Drpcl5rxEK4SWUCbUTaGxA-uB7AnB-6BmZX1odQl2Q0WI"
+        }
+      ],
+      "subtotal": 595000,
+      "shippingCost": 25000,
+      "discountAmount": 25000,
+      "totalAmount": 595000,
+      "paymentStatus": "PAID",
+      "orderStatus": "SHIPPED",
+      "paymentMethod": "QRIS",
+      "midtransTransactionId": "mid-trx-9947604",
+      "snapToken": "snap-sbx-bagus044qris9947604",
+      "statusHistory": [
+        {
+          "id": "ev-8",
+          "status": "SHIPPED",
+          "changedBy": "Admin · Nadia K.",
+          "note": "Dikirim menggunakan JNE Reguler resi BDG-88120394.",
+          "createdAt": "2026-12-19T15:30:00.000Z"
+        },
+        {
+          "id": "ev-9",
+          "status": "PAID (Webhook)",
+          "changedBy": "Midtrans Webhook",
+          "note": "Settlement via QRIS.",
+          "createdAt": "2026-12-19T14:12:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-19T14:10:00.000Z",
+      "updatedAt": "2026-12-19T15:30:00.000Z"
+    },
+    {
+      "id": "ord-041",
+      "orderNumber": "LC-20261218-041",
+      "customerName": "Tari Kusuma",
+      "customerEmail": "tari.kusuma@mail.id",
+      "customerPhone": "+62 812-3004-7781",
+      "shippingAddress": "Jl. Sunset Road No. 25",
+      "province": "Bali",
+      "city": "Badung",
+      "district": "Kuta",
+      "postalCode": "80361",
+      "items": [
+        {
+          "productId": "prod-rinjani",
+          "productSlug": "ransel-kanvas-rinjani-22l",
+          "productName": "Ransel Kanvas Rinjani 22L",
+          "productPrice": 685000,
+          "quantity": 1,
+          "subtotal": 685000,
+          "imageUrl": "/images/prod_ransel_rinjani.jpg"
+        }
+      ],
+      "subtotal": 685000,
+      "shippingCost": 25000,
+      "discountAmount": 25000,
+      "totalAmount": 685000,
+      "paymentStatus": "PAID",
+      "orderStatus": "COMPLETED",
+      "paymentMethod": "Kartu Kredit / Debit",
+      "midtransTransactionId": "mid-trx-9947221",
+      "snapToken": "snap-sbx-tari041cc9947221",
+      "statusHistory": [
+        {
+          "id": "ev-10",
+          "status": "COMPLETED",
+          "changedBy": "Sistem",
+          "note": "Pesanan diterima pelanggan di Kuta, Bali.",
+          "createdAt": "2026-12-18T17:00:00.000Z"
+        },
+        {
+          "id": "ev-11",
+          "status": "PAID (Webhook)",
+          "changedBy": "Midtrans Webhook",
+          "note": "Capture Kartu Kredit lolos fraud review (accept).",
+          "createdAt": "2026-12-18T11:06:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-18T11:05:00.000Z",
+      "updatedAt": "2026-12-18T17:00:00.000Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-fd2465fd",
+      "orderId": "ord-e305d9b0",
+      "orderNumber": "LC-2026-2250",
+      "ownerId": "user-87928d28",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "MT-LC-2026-2250",
+      "snapToken": "71094476-9a6a-418d-8c64-26a1f2432b1a",
+      "paymentMethod": "QRIS",
+      "grossAmount": 450000,
+      "transactionStatus": "PENDING",
+      "webhookStatus": "WAITING",
+      "expiredAt": "2026-12-21T08:47:32.340Z",
+      "createdAt": "2026-12-20T08:47:32.081Z",
+      "updatedAt": "2026-12-20T08:47:32.081Z"
+    },
+    {
+      "id": "pay-f7f118de",
+      "orderId": "ord-6479a1a5",
+      "orderNumber": "LC-2026-2497",
+      "ownerId": "user-87928d28",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "MT-LC-2026-2497",
+      "snapToken": "125f2108-3233-4ad5-9f50-cbceb70fca1d",
+      "paymentMethod": "QRIS",
+      "grossAmount": 190000,
+      "transactionStatus": "PENDING",
+      "webhookStatus": "WAITING",
+      "expiredAt": "2026-12-21T08:45:10.471Z",
+      "createdAt": "2026-12-20T08:45:10.273Z",
+      "updatedAt": "2026-12-20T08:45:10.273Z"
+    },
+    {
+      "id": "pay-685f50f5",
+      "orderId": "ord-b0161957",
+      "orderNumber": "LC-2026-3729",
+      "ownerId": "user-87928d28",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "MT-LC-2026-3729",
+      "snapToken": "2ad11f66-b9f9-4010-be51-6a52333935bf",
+      "paymentMethod": "QRIS",
+      "grossAmount": 335000,
+      "transactionStatus": "PENDING",
+      "webhookStatus": "WAITING",
+      "expiredAt": "2026-12-21T08:45:02.871Z",
+      "createdAt": "2026-12-20T08:45:02.652Z",
+      "updatedAt": "2026-12-20T08:45:02.652Z"
+    },
+    {
+      "id": "pay-0b4ca6f0",
+      "orderId": "ord-8f27db37",
+      "orderNumber": "LC-2026-8358",
+      "ownerId": "user-87928d28",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "MT-LC-2026-8358",
+      "snapToken": "f718add8-ab0b-4652-a47b-61069f6d1f57",
+      "paymentMethod": "QRIS",
+      "grossAmount": 320000,
+      "transactionStatus": "PENDING",
+      "webhookStatus": "WAITING",
+      "expiredAt": "2026-12-21T08:44:45.290Z",
+      "createdAt": "2026-12-20T08:44:44.817Z",
+      "updatedAt": "2026-12-20T08:44:44.817Z"
+    },
+    {
+      "id": "pay-e5be34a5",
+      "orderId": "ord-af30c67f",
+      "orderNumber": "LC-2026-3719",
+      "ownerId": "user-87928d28",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "MT-LC-2026-3719",
+      "snapToken": "SNAP-9CC8DC4C-CD8",
+      "paymentMethod": "QRIS",
+      "grossAmount": 1030000,
+      "transactionStatus": "PAID",
+      "webhookStatus": "SETTLEMENT",
+      "expiredAt": "2026-12-21T08:41:15.648Z",
+      "createdAt": "2026-12-20T08:41:15.648Z",
+      "updatedAt": "2026-12-20T08:41:23.083Z",
+      "paidAt": "2026-12-20T08:41:23.083Z"
+    },
+    {
+      "id": "pay-ord-048",
+      "orderId": "ord-048",
+      "orderNumber": "LC-20261220-048",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "mid-trx-9948102",
+      "snapToken": "snap-sbx-raka048qris9948102",
+      "paymentMethod": "QRIS",
+      "grossAmount": 1540000,
+      "transactionStatus": "PAID",
+      "webhookStatus": "settlement",
+      "paidAt": "2026-12-20T09:45:00.000Z",
+      "expiredAt": "2026-12-21T09:42:00.000Z",
+      "createdAt": "2026-12-20T09:42:00.000Z",
+      "updatedAt": "2026-12-20T09:45:00.000Z"
+    },
+    {
+      "id": "pay-ord-047",
+      "orderId": "ord-047",
+      "orderNumber": "LC-20261220-047",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "mid-trx-9948088",
+      "snapToken": "snap-sbx-sinta047bcava9948088",
+      "paymentMethod": "BCA Virtual Account",
+      "grossAmount": 450000,
+      "transactionStatus": "PENDING",
+      "webhookStatus": "pending",
+      "vaNumber": "8077 0812 3400 8890",
+      "expiredAt": "2026-12-21T08:15:00.000Z",
+      "createdAt": "2026-12-20T08:15:00.000Z",
+      "updatedAt": "2026-12-20T08:15:00.000Z"
+    },
+    {
+      "id": "pay-ord-046",
+      "orderId": "ord-046",
+      "orderNumber": "LC-20261219-046",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "mid-trx-9947910",
+      "snapToken": "snap-sbx-dimas046gopay9947910",
+      "paymentMethod": "GoPay",
+      "grossAmount": 890000,
+      "transactionStatus": "PAID",
+      "webhookStatus": "settlement",
+      "paidAt": "2026-12-19T18:10:00.000Z",
+      "expiredAt": "2026-12-20T17:30:00.000Z",
+      "createdAt": "2026-12-19T17:30:00.000Z",
+      "updatedAt": "2026-12-19T18:10:00.000Z"
+    },
+    {
+      "id": "pay-ord-045",
+      "orderId": "ord-045",
+      "orderNumber": "LC-20261219-045",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "mid-trx-9947855",
+      "snapToken": "snap-sbx-aulia045mnd9947855",
+      "paymentMethod": "Mandiri Bill",
+      "grossAmount": 310000,
+      "transactionStatus": "EXPIRED",
+      "webhookStatus": "expire",
+      "expiredAt": "2026-12-19T12:00:00.000Z",
+      "createdAt": "2026-12-18T12:00:00.000Z",
+      "updatedAt": "2026-12-19T12:00:00.000Z"
+    },
+    {
+      "id": "pay-ord-044",
+      "orderId": "ord-044",
+      "orderNumber": "LC-20261219-044",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "mid-trx-9947604",
+      "snapToken": "snap-sbx-bagus044qris9947604",
+      "paymentMethod": "QRIS",
+      "grossAmount": 595000,
+      "transactionStatus": "PAID",
+      "webhookStatus": "settlement",
+      "paidAt": "2026-12-19T15:30:00.000Z",
+      "expiredAt": "2026-12-20T14:10:00.000Z",
+      "createdAt": "2026-12-19T14:10:00.000Z",
+      "updatedAt": "2026-12-19T15:30:00.000Z"
+    },
+    {
+      "id": "pay-ord-041",
+      "orderId": "ord-041",
+      "orderNumber": "LC-20261218-041",
+      "provider": "MIDTRANS_SNAP",
+      "providerTransactionId": "mid-trx-9947221",
+      "snapToken": "snap-sbx-tari041cc9947221",
+      "paymentMethod": "Kartu Kredit / Debit",
+      "grossAmount": 685000,
+      "transactionStatus": "PAID",
+      "webhookStatus": "settlement",
+      "paidAt": "2026-12-18T17:00:00.000Z",
+      "expiredAt": "2026-12-19T11:05:00.000Z",
+      "createdAt": "2026-12-18T11:05:00.000Z",
+      "updatedAt": "2026-12-18T17:00:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-3f496a90",
+      "orderId": "ord-e305d9b0",
+      "ownerId": "user-87928d28",
+      "orderNumber": "LC-2026-2250",
+      "message": "Pesanan baru LC-2026-2250 sebesar Rp 450.000 menunggu pembayaran.",
+      "type": "pending",
+      "createdAt": "2026-12-20T08:47:32.081Z",
+      "read": false
+    },
+    {
+      "id": "notif-107e0e52",
+      "orderId": "ord-6479a1a5",
+      "ownerId": "user-87928d28",
+      "orderNumber": "LC-2026-2497",
+      "message": "Pesanan baru LC-2026-2497 sebesar Rp 190.000 menunggu pembayaran.",
+      "type": "pending",
+      "createdAt": "2026-12-20T08:45:10.273Z",
+      "read": false
+    },
+    {
+      "id": "notif-50b9d93a",
+      "orderId": "ord-b0161957",
+      "ownerId": "user-87928d28",
+      "orderNumber": "LC-2026-3729",
+      "message": "Pesanan baru LC-2026-3729 sebesar Rp 335.000 menunggu pembayaran.",
+      "type": "pending",
+      "createdAt": "2026-12-20T08:45:02.652Z",
+      "read": false
+    },
+    {
+      "id": "notif-506dc26c",
+      "orderId": "ord-8f27db37",
+      "ownerId": "user-87928d28",
+      "orderNumber": "LC-2026-8358",
+      "message": "Pesanan baru LC-2026-8358 sebesar Rp 320.000 menunggu pembayaran.",
+      "type": "pending",
+      "createdAt": "2026-12-20T08:44:44.817Z",
+      "read": false
+    },
+    {
+      "id": "notif-abad4d67",
+      "orderId": "ord-af30c67f",
+      "ownerId": "user-87928d28",
+      "orderNumber": "LC-2026-3719",
+      "message": "Pesanan baru LC-2026-3719 sebesar Rp 1.030.000 menunggu pembayaran.",
+      "type": "pending",
+      "createdAt": "2026-12-20T08:41:15.648Z",
+      "read": false
+    },
+    {
+      "id": "notif-1",
+      "orderNumber": "LC-20261220-048",
+      "message": "Pesanan LC-20261220-048 terkonfirmasi PAID via QRIS.",
+      "type": "paid",
+      "createdAt": "2026-12-20T09:43:00.000Z",
+      "read": false
+    },
+    {
+      "id": "notif-2",
+      "orderNumber": "LC-20261220-047",
+      "message": "Pesanan LC-20261220-047 menunggu pembayaran BCA VA.",
+      "type": "pending",
+      "createdAt": "2026-12-20T08:15:00.000Z",
+      "read": false
+    },
+    {
+      "id": "notif-3",
+      "orderNumber": "LC-20261219-046",
+      "message": "Pesanan LC-20261219-046 terkonfirmasi PAID via GoPay.",
+      "type": "paid",
+      "createdAt": "2026-12-19T17:32:00.000Z",
+      "read": false
+    }
+  ],
+  "users": [
+    {
+      "uid": "admin-1",
+      "name": "Admin LokaCarry",
+      "email": "admin@lokacarry.id",
+      "phone": "081234567890",
+      "address": "Jl. Kemang Raya No. 12, Jakarta Selatan",
+      "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "role": "ADMIN",
+      "createdAt": "2026-12-20T08:29:46.472Z",
+      "updatedAt": "2026-12-20T08:29:46.472Z"
+    },
+    {
+      "uid": "user-1",
+      "name": "Pelanggan Demo",
+      "email": "pelanggan@lokacarry.id",
+      "phone": "081298765432",
+      "address": "Jl. Dago No. 45, Bandung",
+      "passwordHash": "e606e38b0d8c19b24cf0ee3808183162ea7cd63ff7912dbb22b5e803286b4446",
+      "role": "CUSTOMER",
+      "createdAt": "2026-12-20T08:29:46.472Z",
+      "updatedAt": "2026-12-20T08:29:46.472Z"
+    },
+    {
+      "uid": "user-87928d28",
+      "name": "MUHAMMAD RISKI HASAN",
+      "email": "260705156@student.ar-raniry.ac.id",
+      "phone": "02280984814",
+      "address": "JL.UTAMA LORONG BAKMEE",
+      "passwordHash": "932f3c1b56257ce8539ac269d7aab42550dacf8818d075f0bdf1990562aae3ef",
+      "role": "CUSTOMER",
+      "createdAt": "2026-12-20T08:40:40.115Z",
+      "updatedAt": "2026-12-20T08:40:50.005Z"
+    }
+  ]
+}

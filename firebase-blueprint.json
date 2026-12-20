@@ -1,0 +1,585 @@
+{
+  "entities": {
+    "Admin": {
+      "title": "Admin",
+      "description": "Trusted administrator account mapped by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 160
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "name", "createdAt"]
+    },
+    "Category": {
+      "title": "Category",
+      "description": "Product category shown in the LokaCarry storefront catalog.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Aktif", "Diarsipkan"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "name", "slug", "description", "status", "createdAt", "updatedAt"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "LokaCarry catalog product with pricing, stock, specifications, and visibility flags.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "slug": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 140,
+          "pattern": "^[a-z0-9-]+$"
+        },
+        "sku": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 40
+        },
+        "categoryId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "categoryName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "name": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 140
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1200
+        },
+        "highlights": {
+          "type": "array",
+          "description": "Bounded list of up to 10 product highlight strings."
+        },
+        "specs": {
+          "type": "object",
+          "description": "Structured technical specification map (material, capacity, laptopFit, sku)."
+        },
+        "price": {
+          "type": "integer"
+        },
+        "stock": {
+          "type": "integer"
+        },
+        "imageUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "isActive": {
+          "type": "boolean"
+        },
+        "isFeatured": {
+          "type": "boolean"
+        },
+        "isNew": {
+          "type": "boolean"
+        },
+        "soldCount": {
+          "type": "integer"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "slug",
+        "sku",
+        "categoryId",
+        "categoryName",
+        "name",
+        "description",
+        "highlights",
+        "specs",
+        "price",
+        "stock",
+        "imageUrl",
+        "isActive",
+        "isFeatured",
+        "isNew",
+        "soldCount",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer order with isolated PII accessible only to the owning user or admins.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "orderNumber": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 40
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "customerName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "customerEmail": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 160
+        },
+        "customerPhone": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 24
+        },
+        "shippingAddress": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 400
+        },
+        "province": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "city": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "district": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "postalCode": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 10,
+          "pattern": "^[0-9]{5}$"
+        },
+        "orderNote": {
+          "type": "string",
+          "maxLength": 250
+        },
+        "items": {
+          "type": "array",
+          "description": "Bounded list of up to 20 purchased item snapshot maps."
+        },
+        "subtotal": {
+          "type": "integer"
+        },
+        "shippingCost": {
+          "type": "integer"
+        },
+        "discountAmount": {
+          "type": "integer"
+        },
+        "totalAmount": {
+          "type": "integer"
+        },
+        "paymentStatus": {
+          "type": "string",
+          "enum": ["PENDING", "PAID", "EXPIRED", "FAILED", "REFUNDED"]
+        },
+        "orderStatus": {
+          "type": "string",
+          "enum": [
+            "PENDING_PAYMENT",
+            "PROCESSING",
+            "READY_TO_SHIP",
+            "SHIPPED",
+            "COMPLETED",
+            "CANCELED"
+          ]
+        },
+        "paymentMethod": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "midtransTransactionId": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 80
+        },
+        "snapToken": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 120
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "orderNumber",
+        "ownerId",
+        "customerName",
+        "customerEmail",
+        "customerPhone",
+        "shippingAddress",
+        "province",
+        "city",
+        "district",
+        "postalCode",
+        "items",
+        "subtotal",
+        "shippingCost",
+        "discountAmount",
+        "totalAmount",
+        "paymentStatus",
+        "orderStatus",
+        "paymentMethod",
+        "midtransTransactionId",
+        "snapToken",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "OrderStatusEvent": {
+      "title": "OrderStatusEvent",
+      "description": "Audit trail entry for an order stored as a subcollection document.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "orderId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "status": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60
+        },
+        "changedBy": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "orderId", "status", "changedBy", "note", "createdAt"]
+    },
+    "Payment": {
+      "title": "Payment",
+      "description": "Payment transaction record linked to a customer order.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "orderId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "orderNumber": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 40
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "provider": {
+          "type": "string",
+          "enum": ["MIDTRANS_SNAP"]
+        },
+        "providerTransactionId": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 80
+        },
+        "snapToken": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 120
+        },
+        "paymentMethod": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80
+        },
+        "grossAmount": {
+          "type": "integer"
+        },
+        "transactionStatus": {
+          "type": "string",
+          "enum": ["PENDING", "PAID", "EXPIRED", "FAILED", "REFUNDED"]
+        },
+        "webhookStatus": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 40
+        },
+        "vaNumber": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "paidAt": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "expiredAt": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "orderId",
+        "orderNumber",
+        "ownerId",
+        "provider",
+        "providerTransactionId",
+        "snapToken",
+        "paymentMethod",
+        "grossAmount",
+        "transactionStatus",
+        "webhookStatus",
+        "expiredAt",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Notification": {
+      "title": "Notification",
+      "description": "Order activity notification for the admin dashboard inbox.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "orderId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "orderNumber": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 40
+        },
+        "message": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 300
+        },
+        "type": {
+          "type": "string",
+          "enum": ["paid", "pending", "expired"]
+        },
+        "read": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "orderId", "ownerId", "orderNumber", "message", "type", "read", "createdAt"]
+    },
+    "Cart": {
+      "title": "Cart",
+      "description": "Authenticated user's persisted shopping cart items.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "items": {
+          "type": "array",
+          "description": "Bounded list of up to 30 cart items."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["ownerId", "items", "updatedAt"]
+    },
+    "AppMeta": {
+      "title": "AppMeta",
+      "description": "Application metadata sentinel document such as initial catalog seeding state.",
+      "type": "object",
+      "properties": {
+        "seeded": {
+          "type": "boolean"
+        },
+        "seededBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["seeded", "seededBy", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/Admin" },
+      "description": "Explicit admin allowlist documents keyed by Firebase Auth UID."
+    },
+    "/categories/{categoryId}": {
+      "schema": { "$ref": "#/entities/Category" },
+      "description": "Storefront product categories; active items publicly readable, writes admin-only."
+    },
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Storefront catalog products; active items publicly readable, writes admin-only."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Customer orders containing PII; restricted strictly to ownerId or admin."
+    },
+    "/orders/{orderId}/statusHistory/{eventId}": {
+      "schema": { "$ref": "#/entities/OrderStatusEvent" },
+      "description": "Subcollection storing order status audit trail events."
+    },
+    "/payments/{paymentId}": {
+      "schema": { "$ref": "#/entities/Payment" },
+      "description": "Payment records linked to orders; restricted strictly to ownerId or admin."
+    },
+    "/notifications/{notificationId}": {
+      "schema": { "$ref": "#/entities/Notification" },
+      "description": "Admin order notifications created atomically with customer orders."
+    },
+    "/carts/{userId}": {
+      "schema": { "$ref": "#/entities/Cart" },
+      "description": "Per-user shopping cart persisted in Firestore."
+    },
+    "/app_meta/{docId}": {
+      "schema": { "$ref": "#/entities/AppMeta" },
+      "description": "Application metadata sentinel documents."
+    }
+  }
+}

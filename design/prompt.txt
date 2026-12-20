@@ -1,0 +1,1203 @@
+PRODUCT REQUIREMENTS DOCUMENT (PRD)
+Nama Proyek: Website E-Commerce Versi Dokumen: 1.0 Platform: Web Application Frontend & Backend: Next.js Payment Gateway: Midtrans Snap Database: PostgreSQL ORM: Prisma UI Framework: Tailwind CSS
+1. PROJECT OVERVIEW
+1.1 Latar Belakang
+E-commerce merupakan platform perdagangan elektronik yang memungkinkan pelanggan melakukan pembelian produk secara online tanpa harus datang langsung ke toko.
+Aplikasi ini dikembangkan untuk menyediakan sistem penjualan online yang terintegrasi, mulai dari penampilan katalog produk, pengelolaan keranjang belanja, proses checkout, pembayaran digital, hingga pengelolaan pesanan melalui dashboard admin.
+Aplikasi akan menggunakan Midtrans sebagai payment gateway untuk memproses pembayaran secara online.
+Sistem juga menyediakan dashboard admin agar pemilik toko dapat memantau transaksi, menerima pesanan baru, mengelola produk, serta memperbarui status pesanan secara terpusat.
+1.2 Tujuan Produk
+
+
+Memudahkan pelanggan mencari dan membeli produk secara online.
+
+Menyediakan proses pembayaran digital melalui Midtrans.
+
+Mengotomatiskan konfirmasi pembayaran melalui webhook.
+
+Memudahkan admin mengelola produk dan pesanan.
+
+Menyediakan dashboard untuk memantau transaksi dan pendapatan.
+
+Meningkatkan efisiensi operasional toko.
+1.3 Target Pengguna
+Aplikasi memiliki dua jenis pengguna utama:
+1. Customer (Pembeli)
+
+
+Mengakses katalog produk.
+
+Melihat detail produk.
+
+Menambahkan produk ke keranjang.
+
+Melakukan checkout.
+
+Melakukan pembayaran.
+
+Melihat status pesanan.
+2. Admin (Pengelola Toko)
+
+
+Login ke dashboard.
+
+Mengelola produk.
+
+Mengelola kategori.
+
+Melihat pesanan masuk.
+
+Memantau pembayaran.
+
+Memperbarui status pesanan.
+
+Melihat laporan transaksi.
+2. TECHNOLOGY STACK
+Teknologi yang digunakan dalam pengembangan aplikasi:
+KomponenTeknologiFrameworkNext.js App RouterProgramming LanguageTypeScriptStylingTailwind CSSUI Componentsshadcn/uiDatabasePostgreSQLORMPrismaAuthenticationAuth.jsPayment GatewayMidtrans SnapValidationZodForm ManagementReact Hook FormIconsLucide ReactImage StorageCloudinary / Supabase StorageDeploymentVercelVersion ControlGit & GitHub
+2.1 Arsitektur Aplikasi
+Aplikasi menggunakan arsitektur full-stack Next.js.
+Frontend:
+
+
+Menampilkan halaman toko.
+
+Menampilkan katalog produk.
+
+Mengelola keranjang.
+
+Menampilkan proses checkout.
+
+Menampilkan dashboard admin.
+Backend:
+
+
+Mengelola autentikasi.
+
+Memproses pesanan.
+
+Menghitung total pembayaran.
+
+Mengintegrasikan Midtrans.
+
+Menerima webhook pembayaran.
+
+Mengelola database.
+Database:
+
+
+Menyimpan data pengguna.
+
+Menyimpan produk.
+
+Menyimpan kategori.
+
+Menyimpan keranjang.
+
+Menyimpan pesanan.
+
+Menyimpan transaksi pembayaran.
+3. USER FLOW
+3.1 Customer Flow
+Alur pembelian produk:
+
+
+Customer membuka website.
+
+Customer masuk ke halaman beranda.
+
+Customer melihat katalog produk.
+
+Customer memilih produk.
+
+Sistem menampilkan detail produk.
+
+Customer menentukan jumlah produk.
+
+Customer menambahkan produk ke keranjang.
+
+Customer membuka halaman keranjang.
+
+Customer memeriksa produk dan jumlah pembelian.
+
+Customer menekan tombol Checkout.
+
+Customer mengisi informasi pengiriman.
+
+Sistem menghitung subtotal dan total pembayaran.
+
+Customer menekan tombol Bayar.
+
+Backend membuat pesanan.
+
+Backend meminta Snap Token kepada Midtrans.
+
+Customer diarahkan ke halaman pembayaran Midtrans.
+
+Customer memilih metode pembayaran.
+
+Customer menyelesaikan pembayaran.
+
+Midtrans mengirimkan notifikasi webhook.
+
+Backend memverifikasi notifikasi.
+
+Sistem memperbarui status pembayaran.
+
+Customer melihat konfirmasi pembayaran.
+3.2 Admin Flow
+
+
+Admin membuka halaman login.
+
+Admin memasukkan email dan password.
+
+Sistem memverifikasi akun.
+
+Admin diarahkan ke dashboard.
+
+Admin melihat ringkasan transaksi.
+
+Admin mendapatkan informasi pesanan baru.
+
+Admin membuka detail pesanan.
+
+Admin memeriksa status pembayaran.
+
+Admin memproses pesanan.
+
+Admin memperbarui status pesanan.
+
+Customer dapat melihat perkembangan pesanan.
+4. FUNCTIONAL REQUIREMENTS
+4.1 Beranda (Homepage)
+Halaman utama merupakan halaman pertama yang dilihat customer.
+Fitur:
+
+
+Navbar.
+
+Logo toko.
+
+Menu navigasi.
+
+Search produk.
+
+Banner promosi.
+
+Kategori produk.
+
+Produk terbaru.
+
+Produk unggulan.
+
+Produk terlaris.
+
+Tombol menuju katalog.
+
+Keranjang belanja.
+
+Footer.
+Acceptance Criteria:
+
+
+Customer dapat membuka beranda tanpa login.
+
+Produk ditampilkan berdasarkan data database.
+
+Customer dapat membuka detail produk.
+
+Tampilan responsif di desktop dan mobile.
+4.2 Katalog Produk
+Halaman katalog menampilkan seluruh produk yang tersedia.
+Fitur:
+
+
+Grid produk.
+
+Foto produk.
+
+Nama produk.
+
+Harga produk.
+
+Informasi stok.
+
+Filter kategori.
+
+Pencarian produk.
+
+Sorting harga.
+
+Pagination.
+Acceptance Criteria:
+
+
+Produk hanya menampilkan produk aktif.
+
+Produk yang stoknya habis tetap dapat ditampilkan dengan label Habis.
+
+Pencarian dapat menemukan produk berdasarkan nama.
+
+Filter kategori berjalan dengan benar.
+4.3 Detail Produk
+Halaman ini menampilkan informasi lengkap produk.
+Informasi:
+
+
+Foto produk.
+
+Nama produk.
+
+Harga.
+
+Deskripsi.
+
+Kategori.
+
+Stok tersedia.
+
+Jumlah pembelian.
+
+Tombol Tambah ke Keranjang.
+
+Tombol Beli Sekarang.
+Acceptance Criteria:
+
+
+Customer dapat melihat informasi produk.
+
+Jumlah pembelian tidak boleh melebihi stok.
+
+Produk tidak aktif tidak dapat dibeli.
+
+Sistem menampilkan informasi jika produk habis.
+4.4 Keranjang Belanja
+Fitur keranjang digunakan untuk menampung produk sebelum checkout.
+Fitur:
+
+
+Menampilkan produk.
+
+Menampilkan gambar produk.
+
+Menampilkan harga.
+
+Mengubah jumlah produk.
+
+Menghapus produk.
+
+Menghitung subtotal.
+
+Menghitung total belanja.
+Rumus:
+Subtotal = Harga Produk × Jumlah Produk
+Total Belanja = Jumlah Seluruh Subtotal
+Acceptance Criteria:
+
+
+Customer dapat menambahkan beberapa produk.
+
+Customer dapat mengubah jumlah produk.
+
+Customer dapat menghapus produk.
+
+Total harga diperbarui otomatis.
+
+Sistem memvalidasi stok sebelum checkout.
+Keranjang dapat disimpan menggunakan database untuk customer yang login.
+4.5 Checkout
+Halaman checkout digunakan untuk menyelesaikan proses pemesanan.
+Form informasi customer:
+
+
+Nama lengkap.
+
+Email.
+
+Nomor WhatsApp.
+
+Alamat lengkap.
+
+Provinsi.
+
+Kota/Kabupaten.
+
+Kecamatan.
+
+Kode pos.
+
+Catatan pesanan (opsional).
+Informasi pembayaran:
+
+
+Daftar produk.
+
+Jumlah produk.
+
+Subtotal.
+
+Biaya pengiriman.
+
+Total pembayaran.
+Acceptance Criteria:
+
+
+Seluruh informasi wajib harus divalidasi.
+
+Customer harus menyetujui ringkasan pesanan.
+
+Harga dihitung ulang oleh backend.
+
+Customer tidak dapat mengubah harga melalui browser.
+
+Stok diperiksa kembali sebelum pesanan dibuat.
+4.6 Payment Gateway Midtrans
+Sistem menggunakan Midtrans Snap untuk memproses pembayaran.
+Alur integrasi:
+
+
+Customer melakukan checkout.
+
+Backend membuat order dengan status PENDING.
+
+Backend membuat transaksi ke Midtrans.
+
+Midtrans mengembalikan Snap Token.
+
+Frontend menampilkan halaman pembayaran Midtrans.
+
+Customer memilih metode pembayaran.
+
+Midtrans memproses pembayaran.
+
+Midtrans mengirimkan webhook ke backend.
+
+Backend memverifikasi notifikasi.
+
+Database diperbarui sesuai status transaksi.
+Metode pembayaran mengikuti metode yang diaktifkan pada akun Midtrans merchant.
+Status pembayaran yang harus ditangani:
+Status MidtransStatus InternalPendingPENDINGSettlementPAIDCapturePAID, jika memenuhi validasi fraudExpireEXPIREDCancelCANCELEDDenyFAILEDRefundREFUNDEDPartial RefundPARTIALLY_REFUNDED
+Acceptance Criteria:
+
+
+Backend menghasilkan Snap Token.
+
+Server Key tidak boleh dikirim ke frontend.
+
+Customer dapat membuka halaman pembayaran.
+
+Sistem menerima webhook.
+
+Sistem memverifikasi signature notifikasi.
+
+Sistem memperbarui status transaksi secara otomatis.
+
+Notifikasi duplikat tidak menyebabkan transaksi diproses dua kali.
+PENTING:
+Status pembayaran tidak boleh ditentukan hanya berdasarkan callback JavaScript dari browser.
+Webhook Midtrans harus menjadi sumber utama pembaruan status pembayaran.
+4.7 Konfirmasi Pembayaran
+Halaman konfirmasi menampilkan status transaksi.
+Kondisi halaman:
+Pembayaran Berhasil
+
+
+Nomor pesanan.
+
+Tanggal transaksi.
+
+Total pembayaran.
+
+Status pembayaran.
+
+Ringkasan produk.
+
+Tombol Lihat Pesanan.
+Menunggu Pembayaran
+
+
+Nomor pesanan.
+
+Total pembayaran.
+
+Status menunggu.
+
+Informasi instruksi pembayaran.
+
+Tombol Periksa Status.
+Pembayaran Gagal
+
+
+Informasi transaksi gagal.
+
+Status pembayaran.
+
+Tombol Coba Lagi jika transaksi masih memenuhi syarat.
+Acceptance Criteria:
+
+
+Halaman menampilkan status terbaru dari database.
+
+Customer tidak dapat memalsukan status pembayaran.
+
+Informasi pesanan sesuai dengan transaksi sebenarnya.
+4.8 Dashboard Admin
+Dashboard merupakan pusat pengelolaan aplikasi.
+Informasi utama:
+
+
+Total pendapatan.
+
+Total pesanan.
+
+Pesanan baru.
+
+Pesanan menunggu pembayaran.
+
+Pesanan diproses.
+
+Pesanan selesai.
+Komponen dashboard:
+
+
+Statistik transaksi.
+
+Grafik pendapatan.
+
+Grafik jumlah pesanan.
+
+Daftar pesanan terbaru.
+
+Ringkasan produk terlaris.
+
+Notifikasi pesanan masuk.
+Acceptance Criteria:
+
+
+Hanya admin yang dapat mengakses dashboard.
+
+Data statistik diambil dari database.
+
+Pendapatan hanya menghitung transaksi berhasil dan tidak direfund.
+
+Data dapat diperbarui tanpa harus mengubah data secara manual.
+4.9 Manajemen Produk
+Admin dapat melakukan CRUD produk.
+Fitur:
+
+
+Tambah produk.
+
+Edit produk.
+
+Hapus produk.
+
+Upload gambar.
+
+Mengubah harga.
+
+Mengubah stok.
+
+Mengubah kategori.
+
+Mengaktifkan atau menonaktifkan produk.
+Data produk:
+
+
+ID produk.
+
+Nama produk.
+
+Slug.
+
+Deskripsi.
+
+Harga.
+
+Stok.
+
+Kategori.
+
+Gambar.
+
+Status produk.
+
+Tanggal dibuat.
+4.10 Manajemen Pesanan
+Admin dapat melihat seluruh pesanan customer.
+Informasi pesanan:
+
+
+Nomor pesanan.
+
+Nama customer.
+
+Nomor WhatsApp.
+
+Alamat pengiriman.
+
+Daftar produk.
+
+Jumlah pembelian.
+
+Total pembayaran.
+
+Status pembayaran.
+
+Status pesanan.
+
+Tanggal pesanan.
+Status pesanan:
+
+
+PENDING_PAYMENT
+
+PROCESSING
+
+READY_TO_SHIP
+
+SHIPPED
+
+COMPLETED
+
+CANCELED
+Admin dapat:
+
+
+Melihat detail pesanan.
+
+Mencari pesanan.
+
+Filter status pesanan.
+
+Memperbarui status pesanan.
+
+Melihat informasi pembayaran.
+Ketentuan:
+
+
+Pesanan tidak dapat diproses sebelum pembayaran berhasil.
+
+Status pembayaran dan status pengiriman harus dipisahkan.
+
+Setiap perubahan status dicatat dalam riwayat aktivitas.
+4.11 Riwayat Transaksi
+Admin dapat melihat seluruh transaksi.
+Informasi:
+
+
+Order ID.
+
+Payment ID.
+
+Metode pembayaran.
+
+Total pembayaran.
+
+Status pembayaran.
+
+Waktu pembayaran.
+Fitur:
+
+
+Filter tanggal.
+
+Filter status.
+
+Pencarian transaksi.
+
+Detail transaksi.
+5. DATABASE REQUIREMENTS
+Database menggunakan PostgreSQL dengan Prisma ORM.
+5.1 Tabel Users
+Menyimpan data customer dan admin.
+Field:
+
+
+id
+
+name
+
+email
+
+passwordHash
+
+phone
+
+role
+
+createdAt
+
+updatedAt
+Role:
+
+
+CUSTOMER
+
+ADMIN
+5.2 Tabel Categories
+Field:
+
+
+id
+
+name
+
+slug
+
+description
+
+createdAt
+
+updatedAt
+5.3 Tabel Products
+Field:
+
+
+id
+
+categoryId
+
+name
+
+slug
+
+description
+
+price
+
+stock
+
+imageUrl
+
+isActive
+
+createdAt
+
+updatedAt
+5.4 Tabel Carts
+Field:
+
+
+id
+
+userId
+
+createdAt
+
+updatedAt
+5.5 Tabel CartItems
+Field:
+
+
+id
+
+cartId
+
+productId
+
+quantity
+
+createdAt
+
+updatedAt
+5.6 Tabel Orders
+Field:
+
+
+id
+
+orderNumber
+
+userId
+
+customerName
+
+customerEmail
+
+customerPhone
+
+shippingAddress
+
+subtotal
+
+shippingCost
+
+totalAmount
+
+paymentStatus
+
+orderStatus
+
+createdAt
+
+updatedAt
+5.7 Tabel OrderItems
+Field:
+
+
+id
+
+orderId
+
+productId
+
+productName
+
+productPrice
+
+quantity
+
+subtotal
+Data nama dan harga produk harus disimpan sebagai snapshot agar riwayat transaksi tidak berubah ketika admin mengedit produk.
+5.8 Tabel Payments
+Field:
+
+
+id
+
+orderId
+
+provider
+
+providerTransactionId
+
+snapToken
+
+paymentMethod
+
+grossAmount
+
+transactionStatus
+
+fraudStatus
+
+paidAt
+
+expiredAt
+
+createdAt
+
+updatedAt
+5.9 Tabel PaymentNotifications
+Field:
+
+
+id
+
+orderId
+
+notificationPayload
+
+notificationStatus
+
+processedAt
+
+createdAt
+Tabel ini digunakan untuk mencatat notifikasi pembayaran yang diterima dari Midtrans.
+5.10 Tabel OrderStatusHistory
+Field:
+
+
+id
+
+orderId
+
+oldStatus
+
+newStatus
+
+changedBy
+
+note
+
+createdAt
+6. SYSTEM ARCHITECTURE
+Aplikasi menggunakan Next.js App Router dengan backend melalui Route Handlers.
+Struktur direktori:
+ecommerce/
+│
+├── prisma/
+│   ├── schema.prisma
+│   └── seed.ts
+│
+├── public/
+│   └── images/
+│
+├── src/
+│   ├── app/
+│   │   ├── (store)/
+│   │   │   ├── page.tsx
+│   │   │   ├── katalog/
+│   │   │   ├── produk/[slug]/
+│   │   │   ├── keranjang/
+│   │   │   ├── checkout/
+│   │   │   ├── pembayaran/
+│   │   │   └── pesanan/
+│   │   │
+│   │   ├── admin/
+│   │   │   ├── login/
+│   │   │   ├── dashboard/
+│   │   │   ├── produk/
+│   │   │   ├── kategori/
+│   │   │   ├── pesanan/
+│   │   │   └── transaksi/
+│   │   │
+│   │   └── api/
+│   │       ├── products/
+│   │       ├── cart/
+│   │       ├── checkout/
+│   │       ├── orders/
+│   │       ├── payments/
+│   │       └── webhooks/
+│   │           └── midtrans/
+│   │               └── route.ts
+│   │
+│   ├── components/
+│   │   ├── ui/
+│   │   ├── layout/
+│   │   ├── store/
+│   │   └── admin/
+│   │
+│   ├── lib/
+│   │   ├── prisma.ts
+│   │   ├── auth.ts
+│   │   ├── midtrans.ts
+│   │   └── utils.ts
+│   │
+│   ├── services/
+│   │   ├── product.service.ts
+│   │   ├── order.service.ts
+│   │   ├── payment.service.ts
+│   │   └── dashboard.service.ts
+│   │
+│   ├── schemas/
+│   ├── hooks/
+│   └── types/
+│
+├── .env
+├── package.json
+└── README.md
+7. API REQUIREMENTS
+API menggunakan Next.js Route Handlers.
+7.1 Product API
+MethodEndpointFungsiGET/api/productsMenampilkan produkGET/api/products/[id]Detail produkPOST/api/admin/productsTambah produkPATCH/api/admin/products/[id]Edit produkDELETE/api/admin/products/[id]Hapus produk
+7.2 Cart API
+MethodEndpointFungsiGET/api/cartMelihat keranjangPOST/api/cart/itemsMenambahkan produkPATCH/api/cart/items/[id]Mengubah jumlahDELETE/api/cart/items/[id]Menghapus produk
+7.3 Order API
+MethodEndpointFungsiPOST/api/checkoutMembuat pesananGET/api/ordersMelihat pesananGET/api/orders/[id]Detail pesananPATCH/api/admin/orders/[id]Memperbarui status
+7.4 Payment API
+MethodEndpointFungsiPOST/api/payments/createMembuat transaksi MidtransGET/api/payments/[orderId]Melihat status pembayaranPOST/api/webhooks/midtransMenerima webhook Midtrans
+8. PAYMENT GATEWAY INTEGRATION
+Integrasi menggunakan Midtrans Snap.
+8.1 Environment Variables
+DATABASE_URL=
+
+NEXT_PUBLIC_APP_URL=
+
+MIDTRANS_SERVER_KEY=
+NEXT_PUBLIC_MIDTRANS_CLIENT_KEY=
+
+MIDTRANS_IS_PRODUCTION=false
+
+AUTH_SECRET=
+Ketentuan:
+
+
+Server Key hanya digunakan di backend.
+
+Client Key boleh digunakan di frontend.
+
+Jangan mengunggah file .env ke GitHub.
+
+Gunakan Sandbox untuk pengujian.
+
+Gunakan Production setelah seluruh pengujian berhasil.
+8.2 Payment Process
+Proses pembayaran harus berjalan melalui alur berikut:
+Customer ↓ Checkout ↓ Next.js Backend ↓ Validasi Produk dan Stok ↓ Membuat Order di Database ↓ Meminta Snap Token ke Midtrans ↓ Menampilkan Halaman Pembayaran ↓ Customer Membayar ↓ Midtrans Webhook ↓ Backend Memverifikasi Notifikasi ↓ Memperbarui Database ↓ Dashboard Admin Mendapatkan Data Terbaru
+8.3 Webhook Requirements
+Webhook harus:
+
+
+Memvalidasi signature_key.
+
+Memastikan order_id terdaftar.
+
+Memeriksa gross_amount.
+
+Memeriksa transaction_status.
+
+Memeriksa fraud_status jika relevan.
+
+Mencegah pemrosesan notifikasi berulang.
+
+Memperbarui status pembayaran.
+
+Menyimpan riwayat notifikasi.
+Webhook harus menggunakan HTTPS ketika sudah deployment.
+9. SECURITY REQUIREMENTS
+Keamanan merupakan bagian penting dari aplikasi.
+Ketentuan:
+
+
+Password harus di-hash menggunakan algoritma yang aman.
+
+Server Key Midtrans tidak boleh terekspos ke browser.
+
+Setiap halaman admin harus dilindungi autentikasi.
+
+Gunakan role-based access control.
+
+Validasi semua input menggunakan Zod.
+
+Validasi harga dan stok di backend.
+
+Gunakan Prisma untuk query database.
+
+Terapkan rate limiting pada endpoint sensitif.
+
+Verifikasi signature webhook Midtrans.
+
+Gunakan HTTPS.
+
+Terapkan proteksi terhadap akses data pesanan milik pengguna lain.
+
+Catat aktivitas penting admin.
+10. UI/UX REQUIREMENTS
+10.1 Customer Interface
+Desain yang diinginkan:
+
+
+Modern.
+
+Minimalis.
+
+Profesional.
+
+Bersih.
+
+Responsif.
+
+Mudah digunakan.
+Komponen:
+
+
+Navbar.
+
+Product Card.
+
+Product Detail.
+
+Cart Drawer.
+
+Checkout Form.
+
+Payment Status Card.
+
+Footer.
+10.2 Admin Interface
+Desain dashboard:
+
+
+Sidebar navigasi.
+
+Header dashboard.
+
+Statistik penjualan.
+
+Grafik pendapatan.
+
+Tabel pesanan.
+
+Tabel produk.
+
+Filter transaksi.
+
+Modal konfirmasi.
+
+Toast notification.
+Dashboard harus menggunakan desain yang konsisten dan mudah dipahami.
+11. NON-FUNCTIONAL REQUIREMENTS
+Performance
+
+
+Halaman harus dimuat dengan cepat.
+
+Optimalkan ukuran gambar.
+
+Gunakan pagination untuk data besar.
+
+Gunakan caching untuk data katalog yang sesuai.
+Responsive
+
+
+Mendukung desktop.
+
+Mendukung tablet.
+
+Mendukung smartphone.
+Reliability
+
+
+Pesanan tidak boleh hilang ketika pembayaran pending.
+
+Webhook harus idempotent.
+
+Kegagalan pembayaran tidak boleh menghapus riwayat pesanan.
+
+Status pembayaran harus dapat diperiksa ulang.
+Maintainability
+
+
+Kode menggunakan TypeScript.
+
+Pisahkan business logic dari komponen UI.
+
+Gunakan struktur modular.
+
+Gunakan environment variables.
+12. ACCEPTANCE TESTING
+Sebelum aplikasi dinyatakan selesai, lakukan pengujian berikut:
+No.SkenarioHasil yang Diharapkan1Membuka berandaProduk tampil2Membuka katalogSeluruh produk aktif tampil3Membuka detail produkInformasi produk tampil4Menambahkan produk ke keranjangProduk masuk keranjang5Mengubah jumlah produkTotal diperbarui6CheckoutPesanan berhasil dibuat7Membuat pembayaranSnap Token berhasil dibuat8Pembayaran berhasilStatus menjadi PAID9Pembayaran pendingStatus tetap PENDING10Pembayaran gagalStatus menjadi FAILED11Webhook diterimaDatabase diperbarui12Admin loginDashboard tampil13Admin menambah produkProduk tersimpan14Admin memperbarui pesananStatus berubah15Customer melihat pesananStatus terbaru tampil
+13. DEVELOPMENT ROADMAP
+Pengembangan dilakukan secara bertahap.
+Phase 1: Project Setup
+
+
+Membuat project Next.js.
+
+Mengatur TypeScript.
+
+Menginstal Tailwind CSS.
+
+Mengatur Prisma.
+
+Menghubungkan PostgreSQL.
+
+Membuat struktur direktori.
+Phase 2: Database & Authentication
+
+
+Membuat schema database.
+
+Membuat relasi tabel.
+
+Membuat autentikasi.
+
+Membuat role CUSTOMER dan ADMIN.
+
+Membuat proteksi halaman.
+Phase 3: Customer Interface
+
+
+Membuat beranda.
+
+Membuat katalog.
+
+Membuat detail produk.
+
+Membuat keranjang.
+
+Membuat checkout.
+Phase 4: Admin Dashboard
+
+
+Membuat dashboard.
+
+Membuat manajemen produk.
+
+Membuat manajemen kategori.
+
+Membuat manajemen pesanan.
+
+Membuat riwayat transaksi.
+Phase 5: Midtrans Integration
+
+
+Mengintegrasikan Midtrans Snap.
+
+Membuat transaksi.
+
+Menghasilkan Snap Token.
+
+Membuat webhook.
+
+Memverifikasi pembayaran.
+
+Menghubungkan pembayaran dengan pesanan.
+Phase 6: Testing & Deployment
+
+
+Menguji seluruh fitur.
+
+Menguji pembayaran Sandbox.
+
+Menguji webhook.
+
+Menguji keamanan.
+
+Melakukan deployment.
+
+Mengaktifkan mode Production.
+14. MVP (MINIMUM VIABLE PRODUCT)
+Versi pertama aplikasi harus memprioritaskan fitur berikut:
+Customer:
+
+
+Beranda.
+
+Katalog produk.
+
+Detail produk.
+
+Keranjang.
+
+Checkout.
+
+Pembayaran Midtrans.
+
+Konfirmasi pembayaran.
+
+Riwayat pesanan.
+Admin:
+
+
+Login admin.
+
+Dashboard.
+
+CRUD produk.
+
+Manajemen kategori.
+
+Manajemen pesanan.
+
+Manajemen pembayaran.
+Fitur tambahan seperti voucher, wishlist, review produk, sistem afiliasi, dan notifikasi WhatsApp dapat dikembangkan pada versi berikutnya.
+15. PROJECT SUCCESS CRITERIA
+Aplikasi dinyatakan berhasil apabila:
+
+
+Customer dapat melakukan pembelian dari awal sampai akhir.
+
+Sistem dapat membuat transaksi Midtrans.
+
+Customer dapat menyelesaikan pembayaran.
+
+Webhook dapat memperbarui status pembayaran secara otomatis.
+
+Admin dapat melihat pesanan yang masuk.
+
+Admin dapat mengelola produk.
+
+Admin dapat memperbarui status pesanan.
+
+Dashboard menampilkan data transaksi yang sesuai database.
+
+Aplikasi dapat digunakan melalui desktop dan smartphone.
+
+Tidak terdapat celah akses dasar yang memungkinkan customer mengakses fitur admin.
+END OF PRD DOCUMENT You can hotlink images from the html

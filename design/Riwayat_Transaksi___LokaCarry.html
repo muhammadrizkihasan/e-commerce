@@ -1,0 +1,452 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat Transaksi — LokaCarry</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="216278c99471fe5b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#144226',
+        'warning': '#8E4E00',
+        'light-primary': '#144226',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2D5A3C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#8E4E00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEE2',
+        'light-on-secondary-container': '#6C3A00',
+        'light-tertiary': '#5C2B34',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF5',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#F9FAF5',
+        'light-surface-dim': '#D9DAD6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4EF',
+        'light-surface-container': '#EDEEEA',
+        'light-surface-container-high': '#E7E9E4',
+        'light-surface-container-highest': '#E2E3DE',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DDE5DB',
+        'light-on-surface-variant': '#414942',
+        'light-outline': '#717971',
+        'light-outline-variant': '#C1C9BF',
+        'light-inverse-surface': '#2E312E',
+        'light-inverse-on-surface': '#F0F1EC',
+        'dark-primary': '#A1D2AC',
+        'dark-on-primary': '#07381D',
+        'dark-primary-container': '#2D5A3C',
+        'dark-on-primary-container': '#EBF3E9',
+        'dark-secondary': '#FFB778',
+        'dark-on-secondary': '#4C2700',
+        'dark-secondary-container': '#8E4E00',
+        'dark-on-secondary-container': '#FFEEE2',
+        'dark-tertiary': '#FCB3BD',
+        'dark-on-tertiary': '#50212A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111411',
+        'dark-on-background': '#E2E3DE',
+        'dark-surface': '#111411',
+        'dark-surface-dim': '#111411',
+        'dark-surface-bright': '#373A37',
+        'dark-surface-container-lowest': '#0C0F0C',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1E201E',
+        'dark-surface-container-high': '#282B28',
+        'dark-surface-container-highest': '#333532',
+        'dark-on-surface': '#E2E3DE',
+        'dark-surface-variant': '#414942',
+        'dark-on-surface-variant': '#C1C9BF',
+        'dark-outline': '#8B938A',
+        'dark-outline-variant': '#414942',
+        'dark-inverse-surface': '#E2E3DE',
+        'dark-inverse-on-surface': '#2E312E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex">
+
+  <!-- Persistent Desktop Sidebar -->
+  <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:shrink-0 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen justify-between">
+    <div class="flex flex-col">
+      <div class="h-16 px-gutter-lg border-b border-light-outline-variant flex items-center justify-between">
+        <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="6" fill="#144226"></rect>
+            <path d="M8 10.5C8 8.567 9.567 7 11.5 7H16.5C18.433 7 20 8.567 20 10.5V11.5H8V10.5Z" stroke="#FFFFFF" stroke-width="1.75"></path>
+            <rect x="6.5" y="11.5" width="15" height="10" rx="2" stroke="#FFFFFF" stroke-width="1.75"></rect>
+            <path d="M12 15.5H16" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">LokaCarry</span>
+        </a>
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Admin</span>
+        </span>
+      </div>
+
+      <nav aria-label="Menu admin" class="p-gutter-md flex flex-col gap-gutter-xs">
+        <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">dashboard</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Dashboard</span>
+        </a>
+        <a href="../admin-produk/AdminProduk.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inventory_2</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Produk</span>
+        </a>
+        <a href="../admin-kategori/AdminKategori.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">category</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Kategori</span>
+        </a>
+        <a href="../admin-pesanan/AdminPesanan.html" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Pesanan</span>
+        </a>
+        <a href="AdminTransaksi.html" aria-current="page" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">receipt_long</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Transaksi</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="p-gutter-md border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+      <a href="../beranda/Beranda.html" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">storefront</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Lihat Toko</span>
+      </a>
+      <a href="../admin-login/AdminLogin.html" class="flex items-center gap-gutter-sm px-3 py-2 rounded text-light-error hover:bg-light-error-container/40 font-label text-label-md transition-colors">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">logout</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Keluar</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-drawer" hidden class="fixed inset-0 z-50 lg:hidden flex">
+    <div id="mobile-nav-backdrop" class="fixed inset-0 bg-light-inverse-surface/60"></div>
+    <aside class="relative z-10 w-64 bg-light-surface-container-lowest border-r border-light-outline-variant min-h-screen flex flex-col justify-between">
+      <div class="flex flex-col">
+        <div class="h-16 px-gutter-lg border-b border-light-outline-variant flex items-center justify-between">
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">LokaCarry Admin</span>
+          <button id="close-mobile-nav" type="button" aria-label="Tutup menu" class="p-1.5 rounded text-light-on-surface-variant hover:text-light-on-surface">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <nav aria-label="Menu admin mobile" class="p-gutter-md flex flex-col gap-gutter-xs">
+          <a href="../admin-dashboard/AdminDashboard.html" class="px-3 py-2.5 rounded text-light-on-surface-variant font-label text-label-lg">Dashboard</a>
+          <a href="../admin-produk/AdminProduk.html" class="px-3 py-2.5 rounded text-light-on-surface-variant font-label text-label-lg">Produk</a>
+          <a href="../admin-kategori/AdminKategori.html" class="px-3 py-2.5 rounded text-light-on-surface-variant font-label text-label-lg">Kategori</a>
+          <a href="../admin-pesanan/AdminPesanan.html" class="px-3 py-2.5 rounded text-light-on-surface-variant font-label text-label-lg">Pesanan</a>
+          <a href="AdminTransaksi.html" aria-current="page" class="px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg">Transaksi</a>
+        </nav>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Main Column -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- Top Admin Bar -->
+    <header class="sticky top-0 z-20 h-16 bg-light-surface-container-lowest border-b border-light-outline-variant px-page-margin flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <button id="open-mobile-nav" type="button" aria-label="Buka menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+        </button>
+        <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Admin</span>
+        <span class="text-light-on-surface-variant">/</span>
+        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Riwayat Transaksi</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-md">
+        <a href="../admin-pesanan/AdminPesanan.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Notifikasi pesanan masuk" class="relative inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:border-light-outline">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">notifications</span>
+          <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">3</span>
+          </span>
+        </a>
+        <div class="hidden sm:flex items-center gap-gutter-xs px-3 py-1.5 rounded bg-light-surface-container-low border border-light-outline-variant">
+          <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">account_circle</span>
+          <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Nadia K.</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Riwayat Transaksi Midtrans</h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Log transaksi pembayaran yang diverifikasi melalui webhook Midtrans Snap.</p>
+      </div>
+
+      <!-- Search & Filter Bar -->
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col md:flex-row items-stretch md:items-center justify-between gap-gutter-md">
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="search" class="relative flex items-center w-full md:max-w-sm">
+          <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Cari transaksi</span>
+          <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-lg pointer-events-none" aria-hidden="true">search</span>
+          <input id="trx-search" type="search" placeholder="Cari Order ID atau ID Midtrans..." class="w-full pl-10 pr-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <select id="trx-status-filter" class="rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md py-2 pl-3 pr-8 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option value="Semua">Semua Status Pembayaran</option>
+            <option value="PAID">PAID</option>
+            <option value="PENDING">PENDING</option>
+            <option value="EXPIRED">EXPIRED</option>
+            <option value="FAILED">FAILED</option>
+            <option value="REFUNDED">REFUNDED</option>
+          </select>
+          <input type="date" value="2026-12-20" aria-label="Filter tanggal transaksi" class="rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-body text-body-md py-2 px-3 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </div>
+      </div>
+
+      <!-- Transactions Table -->
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Order ID</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">ID Transaksi Midtrans</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Metode Pembayaran</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Status</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Waktu Pembayaran</th>
+                <th class="px-gutter-md py-3 font-label text-label-md text-light-on-surface-variant text-right" data-design-text-token="label-md">Aksi</th>
+              </tr>
+            </thead>
+            <tbody id="trx-tbody" class="divide-y divide-light-outline-variant">
+              <tr data-key="LC-20261220-048 mid-trx-9948102" data-status="PAID">
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">LC-20261220-048</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">mid-trx-9948102</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">QRIS</td>
+                <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 1.540.000</td>
+                <td class="px-gutter-md py-3">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-primary/10 text-light-primary font-label text-label-sm" data-design-text-token="label-sm">PAID</span>
+                </td>
+                <td class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">20 Des 2026, 09:43</td>
+                <td class="px-gutter-md py-3 text-right">
+                  <button type="button" onclick="openTrxDetail(&#39;LC-20261220-048&#39;, &#39;mid-trx-9948102&#39;, &#39;QRIS&#39;, &#39;Rp 1.540.000&#39;, &#39;PAID (settlement)&#39;)" class="px-2.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm">
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Detail</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr data-key="LC-20261220-047 mid-trx-9948088" data-status="PENDING">
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">LC-20261220-047</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">mid-trx-9948088</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">BCA Virtual Account</td>
+                <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 450.000</td>
+                <td class="px-gutter-md py-3">
+                  <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">PENDING</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">20 Des 2026, 08:15</td>
+                <td class="px-gutter-md py-3 text-right">
+                  <button type="button" onclick="openTrxDetail(&#39;LC-20261220-047&#39;, &#39;mid-trx-9948088&#39;, &#39;BCA Virtual Account&#39;, &#39;Rp 450.000&#39;, &#39;PENDING (pending)&#39;)" class="px-2.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm">
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Detail</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr data-key="LC-20261219-046 mid-trx-9947910" data-status="PAID">
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">LC-20261219-046</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">mid-trx-9947910</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">GoPay</td>
+                <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 890.000</td>
+                <td class="px-gutter-md py-3">
+                  <span class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-primary/10 text-light-primary font-label text-label-sm" data-design-text-token="label-sm">PAID</span>
+                </td>
+                <td class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">19 Des 2026, 17:32</td>
+                <td class="px-gutter-md py-3 text-right">
+                  <button type="button" onclick="openTrxDetail(&#39;LC-20261219-046&#39;, &#39;mid-trx-9947910&#39;, &#39;GoPay&#39;, &#39;Rp 890.000&#39;, &#39;PAID (settlement)&#39;)" class="px-2.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm">
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Detail</span>
+                  </button>
+                </td>
+              </tr>
+
+              <tr data-key="LC-20261219-045 mid-trx-9947855" data-status="EXPIRED">
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">LC-20261219-045</td>
+                <td class="px-gutter-md py-3 font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">mid-trx-9947855</td>
+                <td class="px-gutter-md py-3 font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Mandiri Bill</td>
+                <td class="px-gutter-md py-3 font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 310.000</td>
+                <td class="px-gutter-md py-3">
+                  <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container font-label text-label-sm">
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">EXPIRED</span>
+                  </span>
+                </td>
+                <td class="px-gutter-md py-3 font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">19 Des 2026, 12:00</td>
+                <td class="px-gutter-md py-3 text-right">
+                  <button type="button" onclick="openTrxDetail(&#39;LC-20261219-045&#39;, &#39;mid-trx-9947855&#39;, &#39;Mandiri Bill&#39;, &#39;Rp 310.000&#39;, &#39;EXPIRED (expire)&#39;)" class="px-2.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-sm">
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Detail</span>
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Transaction Detail Modal -->
+  <div id="trx-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-page-margin">
+    <div id="trx-backdrop" class="fixed inset-0 bg-light-inverse-surface/60"></div>
+    <div role="dialog" aria-modal="true" aria-labelledby="trx-modal-title" class="relative z-10 w-full max-w-md bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between border-b border-light-outline-variant pb-gutter-sm">
+        <h2 id="trx-modal-title" class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Detail Transaksi Midtrans</h2>
+        <button id="close-trx-modal" type="button" aria-label="Tutup detail" class="p-1 rounded text-light-on-surface-variant hover:text-light-on-surface">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <dl class="flex flex-col gap-gutter-sm">
+        <div class="flex justify-between gap-gutter-sm">
+          <dt class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Order ID</dt>
+          <dd id="d-order" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">LC-20261220-048</dd>
+        </div>
+        <div class="flex justify-between gap-gutter-sm">
+          <dt class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">ID Transaksi Midtrans</dt>
+          <dd id="d-mid" class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">mid-trx-9948102</dd>
+        </div>
+        <div class="flex justify-between gap-gutter-sm">
+          <dt class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Metode Pembayaran</dt>
+          <dd id="d-method" class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">QRIS</dd>
+        </div>
+        <div class="flex justify-between gap-gutter-sm">
+          <dt class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Total Pembayaran</dt>
+          <dd id="d-total" class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">Rp 1.540.000</dd>
+        </div>
+        <div class="flex justify-between gap-gutter-sm">
+          <dt class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Status Webhook</dt>
+          <dd id="d-status" class="font-mono text-mono-md text-light-on-surface" data-design-text-token="mono-md">PAID (settlement)</dd>
+        </div>
+      </dl>
+      <div class="p-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant">
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Signature SHA-512 terverifikasi oleh backend; idempotensi aktif.</span>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var drawer = document.getElementById('mobile-nav-drawer');
+      document.getElementById('open-mobile-nav').addEventListener('click', function () { drawer.hidden = false; });
+      document.getElementById('close-mobile-nav').addEventListener('click', function () { drawer.hidden = true; });
+      document.getElementById('mobile-nav-backdrop').addEventListener('click', function () { drawer.hidden = true; });
+
+      var search = document.getElementById('trx-search');
+      var filter = document.getElementById('trx-status-filter');
+      var rows = Array.prototype.slice.call(document.querySelectorAll('#trx-tbody tr'));
+      function filterTrx() {
+        var q = search.value.trim().toLowerCase();
+        var s = filter.value;
+        rows.forEach(function (r) {
+          var matchQ = !q || r.getAttribute('data-key').toLowerCase().indexOf(q) !== -1;
+          var matchS = s === 'Semua' || r.getAttribute('data-status') === s;
+          r.hidden = !(matchQ && matchS);
+        });
+      }
+      search.addEventListener('input', filterTrx);
+      filter.addEventListener('change', filterTrx);
+
+      var modal = document.getElementById('trx-modal');
+      document.getElementById('close-trx-modal').addEventListener('click', function () { modal.hidden = true; });
+      document.getElementById('trx-backdrop').addEventListener('click', function () { modal.hidden = true; });
+      window.openTrxDetail = function (order, mid, method, total, status) {
+        document.getElementById('d-order').textContent = order;
+        document.getElementById('d-mid').textContent = mid;
+        document.getElementById('d-method').textContent = method;
+        document.getElementById('d-total').textContent = total;
+        document.getElementById('d-status').textContent = status;
+        modal.hidden = false;
+      };
+    })();
+  </script>
+
+
+</body></html>

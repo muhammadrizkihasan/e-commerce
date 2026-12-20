@@ -1,0 +1,436 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang Belanja — LokaCarry</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="216278c99471fe5b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#144226',
+        'warning': '#8E4E00',
+        'light-primary': '#144226',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2D5A3C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#8E4E00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEE2',
+        'light-on-secondary-container': '#6C3A00',
+        'light-tertiary': '#5C2B34',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF5',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#F9FAF5',
+        'light-surface-dim': '#D9DAD6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4EF',
+        'light-surface-container': '#EDEEEA',
+        'light-surface-container-high': '#E7E9E4',
+        'light-surface-container-highest': '#E2E3DE',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DDE5DB',
+        'light-on-surface-variant': '#414942',
+        'light-outline': '#717971',
+        'light-outline-variant': '#C1C9BF',
+        'light-inverse-surface': '#2E312E',
+        'light-inverse-on-surface': '#F0F1EC',
+        'dark-primary': '#A1D2AC',
+        'dark-on-primary': '#07381D',
+        'dark-primary-container': '#2D5A3C',
+        'dark-on-primary-container': '#EBF3E9',
+        'dark-secondary': '#FFB778',
+        'dark-on-secondary': '#4C2700',
+        'dark-secondary-container': '#8E4E00',
+        'dark-on-secondary-container': '#FFEEE2',
+        'dark-tertiary': '#FCB3BD',
+        'dark-on-tertiary': '#50212A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111411',
+        'dark-on-background': '#E2E3DE',
+        'dark-surface': '#111411',
+        'dark-surface-dim': '#111411',
+        'dark-surface-bright': '#373A37',
+        'dark-surface-container-lowest': '#0C0F0C',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1E201E',
+        'dark-surface-container-high': '#282B28',
+        'dark-surface-container-highest': '#333532',
+        'dark-on-surface': '#E2E3DE',
+        'dark-surface-variant': '#414942',
+        'dark-on-surface-variant': '#C1C9BF',
+        'dark-outline': '#8B938A',
+        'dark-outline-variant': '#414942',
+        'dark-inverse-surface': '#E2E3DE',
+        'dark-inverse-on-surface': '#2E312E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Top Storefront Header (Shell Parity with Beranda) -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-xl">
+        <a href="../beranda/Beranda.html" class="flex items-center gap-gutter-sm text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="6" fill="#144226"></rect>
+            <path d="M8 10.5C8 8.567 9.567 7 11.5 7H16.5C18.433 7 20 8.567 20 10.5V11.5H8V10.5Z" stroke="#FFFFFF" stroke-width="1.75"></path>
+            <rect x="6.5" y="11.5" width="15" height="10" rx="2" stroke="#FFFFFF" stroke-width="1.75"></rect>
+            <path d="M12 15.5H16" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg">LokaCarry</span>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../beranda/Beranda.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Beranda</a>
+          <a href="../beranda/Beranda.html#katalog" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Katalog</a>
+          <a href="../beranda/Beranda.html#kategori" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Kategori</a>
+          <a href="../beranda/Beranda.html#pesanan" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Cek Pesanan</a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-gutter-md flex-1 max-w-md justify-end">
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="search" class="relative flex items-center w-full max-w-xs">
+          <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Cari produk</span>
+          <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-lg pointer-events-none" aria-hidden="true">search</span>
+          <input type="search" placeholder="Cari tas kanvas, pouch..." class="w-full pl-10 pr-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <!-- COMPONENT: button-icon -->
+        <a id="header-cart-link" href="#keranjang" aria-current="page" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Keranjang belanja, 4 item" class="relative inline-flex items-center justify-center w-10 h-10 shrink-0 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:border-light-outline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span id="header-cart-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">4</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="keranjang" class="flex-1 max-w-7xl w-full mx-auto px-page-margin py-gutter-xl">
+    <!-- Page Header -->
+    <div class="flex flex-wrap items-center justify-between gap-gutter-md mb-gutter-lg">
+      <div>
+        <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Keranjang Belanja</h1>
+        <p id="cart-subtitle" class="font-body text-body-md text-light-on-surface-variant mt-1 tabular-nums" data-design-text-token="body-md">3 produk (4 unit) siap diperiksa sebelum checkout.</p>
+      </div>
+      <a href="../beranda/Beranda.html#katalog" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant font-label text-label-lg hover:border-light-outline transition-colors duration-state-change ease-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Lanjut Belanja</span>
+      </a>
+    </div>
+
+    <!-- 2-Column Cart + Order Summary Layout (PRD 4.4) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+      <!-- Left: Cart Items List -->
+      <section aria-label="Daftar produk di keranjang" class="lg:col-span-8 flex flex-col gap-gutter-md">
+        <div id="cart-items-container" class="flex flex-col gap-gutter-md"></div>
+
+        <!-- Empty State (hidden when items > 0) -->
+        <div id="cart-empty-state" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl flex flex-col items-center text-center gap-gutter-md">
+          <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">shopping_bag</span>
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Keranjang Belanja Kosong</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">Tambahkan produk dari katalog LokaCarry untuk melanjutkan ke proses checkout.</p>
+          </div>
+          <a href="../beranda/Beranda.html#katalog" class="inline-flex items-center justify-center px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Lihat Katalog Produk</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Right: Order Summary (PRD 4.4 Formula) -->
+      <aside aria-labelledby="summary-heading" class="lg:col-span-4 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 id="summary-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Ringkasan Belanja</h2>
+
+        <dl class="flex flex-col gap-gutter-sm border-t border-light-outline-variant pt-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <dt class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Subtotal Pesanan</dt>
+            <dd id="summary-subtotal" class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 1.540.000</dd>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <dt class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Estimasi Pengiriman</dt>
+            <dd id="summary-shipping" class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 25.000</dd>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <dt class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Diskon Promo</dt>
+            <dd id="summary-discount" class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">- Rp 25.000</dd>
+          </div>
+        </dl>
+
+        <div class="border-t border-light-outline-variant pt-gutter-md flex items-center justify-between gap-gutter-sm">
+          <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Total Pembayaran</span>
+          <span id="summary-total" class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">Rp 1.540.000</span>
+        </div>
+
+        <!-- COMPONENT: button-with-icon -->
+        <button id="btn-checkout" type="button" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Lanjut ke Checkout</span>
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_forward</span>
+        </button>
+
+        <p class="font-body text-label-md text-light-on-surface-variant text-pretty" data-design-text-token="label-md">
+          Ketersediaan stok akan divalidasi ulang oleh server sebelum token pembayaran Midtrans Snap dibuat.
+        </p>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer (Shell Parity with Beranda) -->
+  <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">LokaCarry</span>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-xs text-pretty" data-design-text-token="body-md">Toko resmi tas kanvas lilin dan aksesori kulit harian. Diproduksi di Bandung, dikirim ke seluruh Indonesia.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Navigasi Toko</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant">
+          <li><a href="../beranda/Beranda.html" class="hover:text-light-on-surface">Beranda</a></li>
+          <li><a href="../beranda/Beranda.html#katalog" class="hover:text-light-on-surface">Katalog Produk</a></li>
+          <li><a href="#keranjang" class="hover:text-light-on-surface">Keranjang Belanja</a></li>
+          <li><a href="../beranda/Beranda.html#pesanan" class="hover:text-light-on-surface">Lacak Status Pesanan</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Pengelola &amp; Bantuan</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant">
+          <li><span>WhatsApp: +62 812-3400-8890</span></li>
+          <li><span>Email: halo@lokacarry.id</span></li>
+          <li><a href="#admin" class="text-light-primary hover:underline">Masuk Dashboard Admin</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm text-light-on-surface-variant">
+        <span class="font-label text-label-md" data-design-text-token="label-md">© 2026 LokaCarry. Seluruh hak cipta dilindungi.</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Single-Seller Storefront · Midtrans Snap</span>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="1666c2c8f1ae30c6===../../images/prod_ransel_rinjani.jpg|||884d685c452e1a19===../../images/prod_sling_karsa.jpg|||43ef939eab2125ca===../../images/prod_pouch_nusa.jpg">
+    const cartItems = [
+      {
+        id: 'rinjani-22l',
+        name: 'Ransel Kanvas Rinjani 22L',
+        category: 'Ransel & Duffel',
+        price: 685000,
+        qty: 1,
+        stock: 14,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAbsfVJMxBL7fjzZ-cSbHlA1rehTW26HY_znDIL3LjiavA2GG9lPrnNJyfMAlkldpValngeaB6kTOcbCk02AkhVYsAXOso2YUgvqYdN8oYhGuF_Lolkygbvtew9U5MmLqT7huma8MjXVlith3NQFEOyxp61QO6Cx_SzLbBhx6DTwgOR85DxApMLhn6Swz0P6V1Ms8Isv8kBD8S_x-fDceTbdx0lclxzD1MLD1MKeIi_DlvwbGlw-sJgRcBkY_g',
+        href: '../detail-produk/DetailProduk.html'
+      },
+      {
+        id: 'karsa-6l',
+        name: 'Tas Selempang Karsa 6L',
+        category: 'Tas Selempang',
+        price: 425000,
+        qty: 1,
+        stock: 9,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBDAfPkC4xXz99cZJDNmcXeB83nV4a06KmdmTb6aXCFfRjOL1dkVlFDlo0y_NdK7Kt02DvP5MsYIE7nL9bU7JxwEteJjkOhy-yoIoM5Y4W5SYvgjAXK5yAgUwLzHYGKnmVE4r62GJWpDERWXIfnAjQJD6OXyuzg2RbMEHZ8ocQiUDJss2Y1jVjbzWd3OKvv_Dh6E5Nai85NB0cgRIWNHR7-4X87dCEPgrDfCdWFcquPbwhTWub4WSF31l8',
+        href: '../detail-produk/DetailProduk.html'
+      },
+      {
+        id: 'pouch-nusa',
+        name: 'Pouch Modular Nusa',
+        category: 'Pouch & Organizer',
+        price: 215000,
+        qty: 2,
+        stock: 3,
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrAKboNCRZ2cka_-MuzSpASCNN5IwsIUTlNC14I9eTrKeQ3WDYSFwro2w8TacztRcf_W03vCgdVim2Wtm0ySzcDQPTp1rimQjv4tKO6EhjUHfLi3RJIUcT_JiIcctQpiWt_nuoVw6OtGWT-EolfNke33B8dx4q5Q5utMGTDAsF1SUalORkS56e-LdNNqksDwMjHxiYaOuuZaq5HT9odtiTrbxEWiogSxmEtkbTED6djZus2QRhKF2j1qHQ',
+        href: '../detail-produk/DetailProduk.html'
+      }
+    ];
+
+    const shippingCost = 25000;
+    const discountAmount = 25000;
+
+    function formatRp(num) {
+      return 'Rp ' + num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    }
+
+    function renderCartPage() {
+      const container = document.getElementById('cart-items-container');
+      const emptyState = document.getElementById('cart-empty-state');
+      const subtitleEl = document.getElementById('cart-subtitle');
+      const badgeEl = document.getElementById('header-cart-badge').querySelector('span');
+      const cartLinkEl = document.getElementById('header-cart-link');
+      const subtotalEl = document.getElementById('summary-subtotal');
+      const shippingEl = document.getElementById('summary-shipping');
+      const discountEl = document.getElementById('summary-discount');
+      const totalEl = document.getElementById('summary-total');
+      const checkoutBtn = document.getElementById('btn-checkout');
+
+      const totalUnits = cartItems.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cartItems.reduce((sum, item) => sum + (item.price * item.qty), 0);
+      const activeShipping = cartItems.length > 0 ? shippingCost : 0;
+      const activeDiscount = cartItems.length > 0 ? discountAmount : 0;
+      const grandTotal = Math.max(0, subtotal + activeShipping - activeDiscount);
+
+      badgeEl.textContent = totalUnits;
+      cartLinkEl.setAttribute('aria-label', 'Keranjang belanja, ' + totalUnits + ' item');
+      subtitleEl.textContent = cartItems.length + ' produk (' + totalUnits + ' unit) siap diperiksa sebelum checkout.';
+
+      subtotalEl.textContent = formatRp(subtotal);
+      shippingEl.textContent = formatRp(activeShipping);
+      discountEl.textContent = activeDiscount > 0 ? '- ' + formatRp(activeDiscount) : 'Rp 0';
+      totalEl.textContent = formatRp(grandTotal);
+
+      if (cartItems.length === 0) {
+        container.innerHTML = '';
+        emptyState.hidden = false;
+        checkoutBtn.disabled = true;
+        checkoutBtn.classList.add('opacity-60', 'cursor-not-allowed');
+        return;
+      }
+
+      emptyState.hidden = true;
+      checkoutBtn.disabled = false;
+      checkoutBtn.classList.remove('opacity-60', 'cursor-not-allowed');
+
+      container.innerHTML = cartItems.map((item, idx) => {
+        const itemSubtotal = item.price * item.qty;
+        return `
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-md flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <a href="${item.href}" class="w-24 h-20 shrink-0 rounded bg-light-surface-container-low border border-light-outline-variant overflow-hidden">
+                <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover">
+              </a>
+              <div class="flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">${item.category}</span>
+                <a href="${item.href}" class="font-title text-title-md text-light-on-surface hover:text-light-primary" data-design-text-token="title-md">${item.name}</a>
+                <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">${formatRp(item.price)} / unit</span>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between sm:justify-end gap-gutter-lg">
+              <div class="inline-flex items-center border border-light-outline-variant rounded bg-light-surface-container-low">
+                <button type="button" onclick="changeItemQty(${idx}, -1)" aria-label="Kurangi jumlah ${item.name}" class="w-8 h-8 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">-</button>
+                <span class="w-8 text-center font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">${item.qty}</span>
+                <button type="button" onclick="changeItemQty(${idx}, 1)" aria-label="Tambah jumlah ${item.name}" class="w-8 h-8 inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container">+</button>
+              </div>
+
+              <div class="flex flex-col items-end min-w-[110px]">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Subtotal</span>
+                <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">${formatRp(itemSubtotal)}</span>
+              </div>
+
+              <button type="button" onclick="removeItem(${idx})" aria-label="Hapus ${item.name}" class="w-9 h-9 inline-flex items-center justify-center rounded border border-light-outline-variant text-light-on-surface-variant hover:text-light-error hover:border-light-error transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">delete</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function changeItemQty(idx, delta) {
+      const item = cartItems[idx];
+      const next = item.qty + delta;
+      if (next <= 0) {
+        cartItems.splice(idx, 1);
+      } else if (next <= item.stock) {
+        item.qty = next;
+      }
+      renderCartPage();
+    }
+
+    function removeItem(idx) {
+      cartItems.splice(idx, 1);
+      renderCartPage();
+    }
+
+    renderCartPage();
+  </script>
+
+
+</body></html>

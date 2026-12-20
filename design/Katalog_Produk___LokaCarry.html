@@ -1,0 +1,612 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk — LokaCarry</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="216278c99471fe5b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#144226',
+        'warning': '#8E4E00',
+        'light-primary': '#144226',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2D5A3C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#8E4E00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEEE2',
+        'light-on-secondary-container': '#6C3A00',
+        'light-tertiary': '#5C2B34',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF5',
+        'light-on-background': '#1A1C1A',
+        'light-surface': '#F9FAF5',
+        'light-surface-dim': '#D9DAD6',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4EF',
+        'light-surface-container': '#EDEEEA',
+        'light-surface-container-high': '#E7E9E4',
+        'light-surface-container-highest': '#E2E3DE',
+        'light-on-surface': '#1A1C1A',
+        'light-surface-variant': '#DDE5DB',
+        'light-on-surface-variant': '#414942',
+        'light-outline': '#717971',
+        'light-outline-variant': '#C1C9BF',
+        'light-inverse-surface': '#2E312E',
+        'light-inverse-on-surface': '#F0F1EC',
+        'dark-primary': '#A1D2AC',
+        'dark-on-primary': '#07381D',
+        'dark-primary-container': '#2D5A3C',
+        'dark-on-primary-container': '#EBF3E9',
+        'dark-secondary': '#FFB778',
+        'dark-on-secondary': '#4C2700',
+        'dark-secondary-container': '#8E4E00',
+        'dark-on-secondary-container': '#FFEEE2',
+        'dark-tertiary': '#FCB3BD',
+        'dark-on-tertiary': '#50212A',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111411',
+        'dark-on-background': '#E2E3DE',
+        'dark-surface': '#111411',
+        'dark-surface-dim': '#111411',
+        'dark-surface-bright': '#373A37',
+        'dark-surface-container-lowest': '#0C0F0C',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1E201E',
+        'dark-surface-container-high': '#282B28',
+        'dark-surface-container-highest': '#333532',
+        'dark-on-surface': '#E2E3DE',
+        'dark-surface-variant': '#414942',
+        'dark-on-surface-variant': '#C1C9BF',
+        'dark-outline': '#8B938A',
+        'dark-outline-variant': '#414942',
+        'dark-inverse-surface': '#E2E3DE',
+        'dark-inverse-on-surface': '#2E312E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"DM Sans"', 'sans-serif'],
+        'body': ['"DM Sans"', 'sans-serif'],
+        'label': ['"DM Sans"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Top Storefront Header (Opaque, no backdrop-blur) -->
+  <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin h-16 flex items-center justify-between gap-gutter-lg">
+      <!-- Brand Logo & Nav -->
+      <div class="flex items-center gap-gutter-xl">
+        <a href="../beranda/Beranda.html" class="flex items-center gap-gutter-sm text-light-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary rounded-sm">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect width="28" height="28" rx="6" fill="#144226"></rect>
+            <path d="M8 10.5C8 8.567 9.567 7 11.5 7H16.5C18.433 7 20 8.567 20 10.5V11.5H8V10.5Z" stroke="#FFFFFF" stroke-width="1.75"></path>
+            <rect x="6.5" y="11.5" width="15" height="10" rx="2" stroke="#FFFFFF" stroke-width="1.75"></rect>
+            <path d="M12 15.5H16" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-title-lg text-light-on-surface tracking-tight" data-design-text-token="title-lg">LokaCarry</span>
+        </a>
+
+        <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../beranda/Beranda.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Beranda</a>
+          <a href="#katalog" aria-current="page" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1" data-design-text-token="label-lg">Katalog</a>
+          <a href="#kategori-filter" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Kategori</a>
+          <a href="../konfirmasi-pembayaran/KonfirmasiPembayaran.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change ease-state-change py-1" data-design-text-token="label-lg">Cek Pesanan</a>
+        </nav>
+      </div>
+
+      <!-- Search + Cart Access -->
+      <div class="flex items-center gap-gutter-md flex-1 max-w-md justify-end">
+        <!-- COMPONENT: input-field-icon -->
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="search" class="relative flex items-center w-full max-w-xs">
+          <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Cari produk</span>
+          <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-lg pointer-events-none" aria-hidden="true">search</span>
+          <input id="header-search-input" type="search" placeholder="Cari tas kanvas, pouch..." class="w-full pl-10 pr-3 py-2 rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:bg-light-surface-container-lowest focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <!-- COMPONENT: button-icon -->
+        <a id="open-cart-btn" href="../keranjang-belanja/KeranjangBelanja.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Buka keranjang belanja, 2 item" class="relative inline-flex items-center justify-center w-10 h-10 shrink-0 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low hover:border-light-outline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <!-- COMPONENT: badge-numeric -->
+          <span id="cart-count-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute -top-1.5 -right-1.5 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm tabular-nums">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">2</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="katalog" class="flex-1">
+    <!-- Page Header & Breadcrumb -->
+    <section class="bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <nav aria-label="Breadcrumb" class="flex items-center gap-gutter-xs text-light-on-surface-variant">
+            <a href="../beranda/Beranda.html" class="font-label text-label-md hover:text-light-on-surface" data-design-text-token="label-md">Beranda</a>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">chevron_right</span>
+            <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Katalog Produk</span>
+          </nav>
+          <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Katalog Produk LokaCarry</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-md">Seluruh koleksi tas kanvas lilin dan aksesori kulit nabati aktif yang tersedia langsung dari workshop Bandung.</p>
+        </div>
+        <p id="result-count" class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">Menampilkan 8 dari 8 produk aktif</p>
+      </div>
+    </section>
+
+    <!-- Filter Toolbar & Product Grid -->
+    <section class="max-w-7xl mx-auto px-page-margin py-section flex flex-col gap-gutter-xl">
+      <!-- Filter & Sort Bar -->
+      <div id="kategori-filter" class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md pb-gutter-md border-b border-light-outline-variant">
+        <!-- Category Filter Chips -->
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter kategori produk">
+          <button type="button" data-filter-cat="Semua" class="cat-chip px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Semua (8)</span>
+          </button>
+          <button type="button" data-filter-cat="Ransel" class="cat-chip px-3.5 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Ransel &amp; Travel (3)</span>
+          </button>
+          <button type="button" data-filter-cat="Tas Selempang" class="cat-chip px-3.5 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Tas Selempang (1)</span>
+          </button>
+          <button type="button" data-filter-cat="Pouch &amp; Sleeve" class="cat-chip px-3.5 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Pouch &amp; Sleeve (2)</span>
+          </button>
+          <button type="button" data-filter-cat="Aksesori" class="cat-chip px-3.5 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change ease-state-change">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Aksesori (2)</span>
+          </button>
+        </div>
+
+        <!-- Search & Sort Controls -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm">
+          <label class="relative flex items-center min-w-[220px]">
+            <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Filter nama produk</span>
+            <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-lg pointer-events-none" aria-hidden="true">filter_list</span>
+            <input id="catalog-search-input" type="search" placeholder="Filter nama produk..." class="w-full pl-10 pr-3 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface placeholder:text-light-on-surface-variant font-body text-body-md focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <label class="flex items-center gap-gutter-sm">
+            <span class="font-label text-label-md text-light-on-surface-variant whitespace-nowrap" data-design-text-token="label-md">Urutkan:</span>
+            <select id="sort-select" class="rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md py-2 pl-3 pr-8 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="newest">Produk Terbaru</option>
+              <option value="price-asc">Harga Terendah</option>
+              <option value="price-desc">Harga Tertinggi</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <!-- Product Grid -->
+      <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- Product 1 -->
+        <article data-name="Ransel Kanvas Rinjani 22L" data-category="Ransel" data-price="785000" data-order="1" data-stock="14" class="catalog-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-light-outline">
+          <div>
+            <a href="../detail-produk/DetailProduk.html" class="block aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbsfVJMxBL7fjzZ-cSbHlA1rehTW26HY_znDIL3LjiavA2GG9lPrnNJyfMAlkldpValngeaB6kTOcbCk02AkhVYsAXOso2YUgvqYdN8oYhGuF_Lolkygbvtew9U5MmLqT7huma8MjXVlith3NQFEOyxp61QO6Cx_SzLbBhx6DTwgOR85DxApMLhn6Swz0P6V1Ms8Isv8kBD8S_x-fDceTbdx0lclxzD1MLD1MKeIi_DlvwbGlw-sJgRcBkY_g" alt="Ransel Kanvas Rinjani 22L hijau tua" class="w-full h-full object-cover" data-stitch-original-src="1666c2c8f1ae30c6===../../images/prod_ransel_rinjani.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Ransel</span>
+                </span>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Stok: 14</span>
+              </div>
+              <a href="../detail-produk/DetailProduk.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors" data-design-text-token="title-md">Ransel Kanvas Rinjani 22L</a>
+              <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 785.000</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md">
+            <button type="button" onclick="addCatalogItem(&#39;Ransel Kanvas Rinjani 22L&#39;)" class="w-full inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Tambah ke Keranjang</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 2 -->
+        <article data-name="Tas Selempang Karsa 8L" data-category="Tas Selempang" data-price="425000" data-order="2" data-stock="9" class="catalog-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-light-outline">
+          <div>
+            <a href="../detail-produk/DetailProduk.html" class="block aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDAfPkC4xXz99cZJDNmcXeB83nV4a06KmdmTb6aXCFfRjOL1dkVlFDlo0y_NdK7Kt02DvP5MsYIE7nL9bU7JxwEteJjkOhy-yoIoM5Y4W5SYvgjAXK5yAgUwLzHYGKnmVE4r62GJWpDERWXIfnAjQJD6OXyuzg2RbMEHZ8ocQiUDJss2Y1jVjbzWd3OKvv_Dh6E5Nai85NB0cgRIWNHR7-4X87dCEPgrDfCdWFcquPbwhTWub4WSF31l8" alt="Tas Selempang Karsa 8L warna sage" class="w-full h-full object-cover" data-stitch-original-src="884d685c452e1a19===../../images/prod_sling_karsa.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Tas Selempang</span>
+                </span>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Stok: 9</span>
+              </div>
+              <a href="../detail-produk/DetailProduk.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors" data-design-text-token="title-md">Tas Selempang Karsa 8L</a>
+              <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 425.000</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md">
+            <button type="button" onclick="addCatalogItem(&#39;Tas Selempang Karsa 8L&#39;)" class="w-full inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Tambah ke Keranjang</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 3 -->
+        <article data-name="Pouch Organizer Nusa" data-category="Pouch &amp; Sleeve" data-price="165000" data-order="3" data-stock="26" class="catalog-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-light-outline">
+          <div>
+            <a href="../detail-produk/DetailProduk.html" class="block aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAKboNCRZ2cka_-MuzSpASCNN5IwsIUTlNC14I9eTrKeQ3WDYSFwro2w8TacztRcf_W03vCgdVim2Wtm0ySzcDQPTp1rimQjv4tKO6EhjUHfLi3RJIUcT_JiIcctQpiWt_nuoVw6OtGWT-EolfNke33B8dx4q5Q5utMGTDAsF1SUalORkS56e-LdNNqksDwMjHxiYaOuuZaq5HT9odtiTrbxEWiogSxmEtkbTED6djZus2QRhKF2j1qHQ" alt="Pouch Organizer Nusa kanvas oatmeal" class="w-full h-full object-cover" data-stitch-original-src="43ef939eab2125ca===../../images/prod_pouch_nusa.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Pouch &amp; Sleeve</span>
+                </span>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Stok: 26</span>
+              </div>
+              <a href="../detail-produk/DetailProduk.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors" data-design-text-token="title-md">Pouch Organizer Nusa</a>
+              <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 165.000</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md">
+            <button type="button" onclick="addCatalogItem(&#39;Pouch Organizer Nusa&#39;)" class="w-full inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Tambah ke Keranjang</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 4 (Out of Stock - "Habis" label per PRD 4.2) -->
+        <article data-name="Sleeve Laptop Batara 14 Inci" data-category="Pouch &amp; Sleeve" data-price="295000" data-order="4" data-stock="0" class="catalog-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden">
+          <div>
+            <a href="../detail-produk/DetailProduk.html" class="block aspect-[4/3] bg-light-surface-container-low overflow-hidden opacity-75">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD059myHWhg-p5Ya62E8YCWkHmxhijJfGtShqYNYwlxadsdOuNwBMLZZEoTjl5O2DIO2mOyNLK6T6MMNRSvRl501pLSkyxDZuSr0gdYS3Bs4EcVSvs-ao0chEhHQJevHQd_0V-wBKXiyqTJiKyuFFr7odDtjVy6ym0Vhm6Y-OvaOdzJ_cpaIxE0l1dyYL8AWGf3xrr5MpPSSM3xodeRIGHVH4mCuqDfVPonSkZ6__4FyE6WmNc0Ch2NXeOIgA" alt="Sleeve Laptop Batara 14 Inci" class="w-full h-full object-cover" data-stitch-original-src="17bdcf39ee1f2654===../../images/prod_sleeve_batara.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <!-- COMPONENT: badge-error -->
+                <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-error-container text-light-on-error-container font-label text-label-sm">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Habis</span>
+                </span>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Stok: 0</span>
+              </div>
+              <a href="../detail-produk/DetailProduk.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors" data-design-text-token="title-md">Sleeve Laptop Batara 14 Inci</a>
+              <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 295.000</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md">
+            <!-- COMPONENT: button-primary-disabled -->
+            <button data-component-id="button-primary-disabled" data-component-type="button" data-component-variant="primary" type="button" disabled class="w-full inline-flex items-center justify-center gap-gutter-sm px-5 py-2.5 rounded bg-light-surface-container-highest text-light-on-surface-variant font-label text-label-lg cursor-not-allowed opacity-70">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Stok Habis</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 5 -->
+        <article data-name="Tote Bag Kanvas Selaras" data-category="Ransel" data-price="310000" data-order="5" data-stock="21" class="catalog-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-light-outline">
+          <div>
+            <a href="../detail-produk/DetailProduk.html" class="block aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvEULTLd9eahF05bpOnisiHvNpa71jsdcht1VGNYJHghb8FguDmNM8RRy6AMQRPkacT5vkHIy8bHTVKPnzKLbq6D_CVckcCJabav2j00I9dP51Bvj-7drreSPMh64ABAR6t-56aMh3wYGcOZo-eK1ZwHEAkDaCoUBV_gLDkWHGrrY3D2u0kzT028gwLWmRZc46NsuktCQRHffYxplS8PXMnS-GkbUqPa7oe5ZHHYIovfNskRzNvuf9QH07" alt="Tote Bag Kanvas Selaras warna ecru" class="w-full h-full object-cover" data-stitch-original-src="56b011646e296e9d===../../images/prod_tote_selaras.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Baru</span>
+                </span>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Stok: 21</span>
+              </div>
+              <a href="../detail-produk/DetailProduk.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors" data-design-text-token="title-md">Tote Bag Kanvas Selaras</a>
+              <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 310.000</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md">
+            <button type="button" onclick="addCatalogItem(&#39;Tote Bag Kanvas Selaras&#39;)" class="w-full inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Tambah ke Keranjang</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 6 -->
+        <article data-name="Duffel Perjalanan Merapi 38L" data-category="Ransel" data-price="890000" data-order="6" data-stock="7" class="catalog-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-light-outline">
+          <div>
+            <a href="../detail-produk/DetailProduk.html" class="block aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAabBk8QweGbsc_6w1ewFvmaZ5RH7VORif8x7o4tGWfzRfPQ_DOxH3bSi82La07ioZpVRlA0WeTY94PFHWLMJtsanZzOp4xu5M2QZ2z_FXYTQMKZIF-IIb5sYO98hpE-o9PdU0cnWS6Jr4imTD4BVjRk70pdKXLsNhhqVZjJUlV_EH6Wax4oxfGzppLEX9pk4vOGy8ysV9FETa4rEN9muhMwi3Sntj_FfWOvAimhmHs_x1oyJY5TeGi2X3IEQ" alt="Duffel Perjalanan Merapi 38L" class="w-full h-full object-cover" data-stitch-original-src="ff27c177b5599581===../../images/prod_duffel_merapi.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Baru</span>
+                </span>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Stok: 7</span>
+              </div>
+              <a href="../detail-produk/DetailProduk.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors" data-design-text-token="title-md">Duffel Perjalanan Merapi 38L</a>
+              <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 890.000</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md">
+            <button type="button" onclick="addCatalogItem(&#39;Duffel Perjalanan Merapi 38L&#39;)" class="w-full inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Tambah ke Keranjang</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 7 -->
+        <article data-name="Dompet Kartu Loka" data-category="Aksesori" data-price="175000" data-order="7" data-stock="18" class="catalog-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-light-outline">
+          <div>
+            <a href="../detail-produk/DetailProduk.html" class="block aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjbHghn10lK44SEYkQgGImm4fqnL6XoIWTpJ-3RIVQI7ssT1gRNIS7SUKSDoxgDIp_FRFBUaawlQx5E-_FSvWIhZD3yxbTXcn21hweeSURaje-x1WLfwA1TLQ3GBpNikcHL46x44zQUwMb4-Y3CAwe6jivEeXs1D0qDzgsZVHOCNETxafC9bB3R6xrCnhPwd_t12rmsZkmjKd2rstCclcjoTFHZuN4dg1Ql7Pivwkyw-denlhHlGSYZA" alt="Dompet Kartu Loka kanvas zaitun" class="w-full h-full object-cover" data-stitch-original-src="fbc766302f6f4bae===../../images/prod_dompet_loka.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Aksesori</span>
+                </span>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Stok: 18</span>
+              </div>
+              <a href="../detail-produk/DetailProduk.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors" data-design-text-token="title-md">Dompet Kartu Loka</a>
+              <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 175.000</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md">
+            <button type="button" onclick="addCatalogItem(&#39;Dompet Kartu Loka&#39;)" class="w-full inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Tambah ke Keranjang</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Product 8 -->
+        <article data-name="Strap Kamera Anyaman Sage" data-category="Aksesori" data-price="245000" data-order="8" data-stock="11" class="catalog-card h-full flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden transition-colors duration-state-change ease-state-change hover:border-light-outline">
+          <div>
+            <a href="../detail-produk/DetailProduk.html" class="block aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBNQJBzRy-jBOYXSnA8Mgfpg-DrhQEGKKPvZd9KKoVaEE3RWDq4YlZwTq0aAOHtrWH5OknyhLO2gMrwbYOCOQUp16ixkNq2dFVpM4QLFDiWzZ3dkKJTJwn_Y-M-zZaIhjAouuZNMEzKPkRgJACpy5NaIJmMOG3c3OMQK8PhALIdJwCgUqbe9Y1xIS9BrkPAOMwLuZBqoM_Wk8Drpcl5rxEK4SWUCbUTaGxA-uB7AnB-6BmZX1odQl2Q0WI" alt="Strap Kamera Anyaman Sage" class="w-full h-full object-cover" data-stitch-original-src="ec1ffb2af9c4524e===../../images/prod_strap_kamera.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Aksesori</span>
+                </span>
+                <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">Stok: 11</span>
+              </div>
+              <a href="../detail-produk/DetailProduk.html" class="font-title text-title-md text-light-on-surface hover:text-light-primary transition-colors" data-design-text-token="title-md">Strap Kamera Anyaman Sage</a>
+              <p class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 245.000</p>
+            </div>
+          </div>
+          <footer class="px-gutter-md pb-gutter-md">
+            <button type="button" onclick="addCatalogItem(&#39;Strap Kamera Anyaman Sage&#39;)" class="w-full inline-flex items-center justify-center px-4 py-2 rounded bg-light-surface-container-lowest text-light-primary border border-light-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary hover:text-light-on-primary">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Tambah ke Keranjang</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="empty-state" hidden class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant" aria-hidden="true">search_off</span>
+        <h2 class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Produk tidak ditemukan</h2>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-md" data-design-text-token="body-md">Coba ubah kata kunci pencarian atau pilih kategori lain.</p>
+        <button type="button" id="reset-filters-btn" class="mt-2 px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Reset Filter</span>
+        </button>
+      </div>
+
+      <!-- Pagination -->
+      <nav aria-label="Halaman katalog" class="flex items-center justify-between pt-gutter-md border-t border-light-outline-variant">
+        <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">Halaman 1 dari 2</span>
+        <div class="flex items-center gap-gutter-xs">
+          <button type="button" disabled class="inline-flex items-center justify-center px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md opacity-60 cursor-not-allowed">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Sebelumnya</span>
+          </button>
+          <button type="button" aria-current="page" class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">
+            <span class="font-label text-label-md" data-design-text-token="label-md">1</span>
+          </button>
+          <button type="button" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md tabular-nums">
+            <span class="font-label text-label-md" data-design-text-token="label-md">2</span>
+          </button>
+          <button type="button" class="inline-flex items-center justify-center px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md">
+            <span class="font-label text-label-md" data-design-text-token="label-md">Berikutnya</span>
+          </button>
+        </div>
+      </nav>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">LokaCarry</span>
+        <p class="font-body text-body-md text-light-on-surface-variant max-w-xs text-pretty" data-design-text-token="body-md">Toko resmi tas kanvas lilin dan aksesori kulit harian. Diproduksi di Bandung, dikirim ke seluruh Indonesia.</p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Navigasi Toko</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant">
+          <li><a href="../beranda/Beranda.html" class="hover:text-light-on-surface">Beranda</a></li>
+          <li><a href="#katalog" class="hover:text-light-on-surface">Katalog Produk</a></li>
+          <li><a href="#kategori-filter" class="hover:text-light-on-surface">Kategori</a></li>
+          <li><a href="../konfirmasi-pembayaran/KonfirmasiPembayaran.html" class="hover:text-light-on-surface">Lacak Status Pesanan</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <h3 class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Pengelola &amp; Bantuan</h3>
+        <ul class="flex flex-col gap-gutter-xs font-body text-body-md text-light-on-surface-variant">
+          <li><span>WhatsApp: +62 812-3400-8890</span></li>
+          <li><span>Email: halo@lokacarry.id</span></li>
+          <li><a href="../admin-login/AdminLogin.html" class="text-light-primary hover:underline">Masuk Dashboard Admin</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm text-light-on-surface-variant">
+        <span class="font-label text-label-md" data-design-text-token="label-md">© 2026 LokaCarry. Seluruh hak cipta dilindungi.</span>
+        <span class="font-label text-label-md" data-design-text-token="label-md">Single-Seller Storefront · Midtrans Snap</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast feedback -->
+  <div id="toast" hidden role="status" aria-live="polite" class="fixed bottom-5 right-5 z-40 px-4 py-3 rounded bg-light-inverse-surface text-light-inverse-on-surface font-label text-label-md">
+    <span id="toast-msg" class="font-label text-label-md" data-design-text-token="label-md">Produk ditambahkan ke keranjang.</span>
+  </div>
+
+  <script>
+    (function () {
+      var grid = document.getElementById('catalog-grid');
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.catalog-card'));
+      var chips = Array.prototype.slice.call(document.querySelectorAll('.cat-chip'));
+      var headerSearch = document.getElementById('header-search-input');
+      var catalogSearch = document.getElementById('catalog-search-input');
+      var sortSelect = document.getElementById('sort-select');
+      var resultCount = document.getElementById('result-count');
+      var emptyState = document.getElementById('empty-state');
+      var resetBtn = document.getElementById('reset-filters-btn');
+      var cartBadge = document.getElementById('cart-count-badge');
+      var cartCount = 2;
+      var activeCategory = 'Semua';
+
+      function applyFilters() {
+        var q = (catalogSearch.value || headerSearch.value || '').trim().toLowerCase();
+        var visible = [];
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category');
+          var name = card.getAttribute('data-name').toLowerCase();
+          var matchCat = activeCategory === 'Semua' || cat === activeCategory;
+          var matchQuery = !q || name.indexOf(q) !== -1;
+          if (matchCat && matchQuery) {
+            card.hidden = false;
+            visible.push(card);
+          } else {
+            card.hidden = true;
+          }
+        });
+
+        var sortVal = sortSelect.value;
+        visible.sort(function (a, b) {
+          if (sortVal === 'price-asc') return Number(a.getAttribute('data-price')) - Number(b.getAttribute('data-price'));
+          if (sortVal === 'price-desc') return Number(b.getAttribute('data-price')) - Number(a.getAttribute('data-price'));
+          return Number(a.getAttribute('data-order')) - Number(b.getAttribute('data-order'));
+        });
+        visible.forEach(function (card) { grid.appendChild(card); });
+
+        resultCount.textContent = 'Menampilkan ' + visible.length + ' dari ' + cards.length + ' produk aktif';
+        emptyState.hidden = visible.length > 0;
+        grid.hidden = visible.length === 0;
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeCategory = chip.getAttribute('data-filter-cat');
+          chips.forEach(function (c) {
+            var isSelected = c === chip;
+            c.className = isSelected
+              ? 'cat-chip px-3.5 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change'
+              : 'cat-chip px-3.5 py-2 rounded bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container-low font-label text-label-md transition-colors duration-state-change ease-state-change';
+          });
+          applyFilters();
+        });
+      });
+
+      headerSearch.addEventListener('input', function () {
+        catalogSearch.value = headerSearch.value;
+        applyFilters();
+      });
+      catalogSearch.addEventListener('input', applyFilters);
+      sortSelect.addEventListener('change', applyFilters);
+
+      resetBtn.addEventListener('click', function () {
+        activeCategory = 'Semua';
+        headerSearch.value = '';
+        catalogSearch.value = '';
+        sortSelect.value = 'newest';
+        chips[0].click();
+      });
+
+      window.addCatalogItem = function (name) {
+        cartCount += 1;
+        cartBadge.querySelector('span').textContent = String(cartCount);
+        var toast = document.getElementById('toast');
+        document.getElementById('toast-msg').textContent = name + ' ditambahkan ke keranjang.';
+        toast.hidden = false;
+        setTimeout(function () { toast.hidden = true; }, 2200);
+      };
+    })();
+  </script>
+
+
+</body></html>
